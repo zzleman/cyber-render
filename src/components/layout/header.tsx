@@ -35,6 +35,7 @@ export function Header() {
   const overFilm = pathname === "/" && !scrolled && !open;
 
   return (
+    <>
     <header
       className={cn(
         "fixed inset-x-0 top-0 z-50 border-b transition-[background-color,border-color,backdrop-filter] duration-300",
@@ -123,14 +124,16 @@ export function Header() {
           </button>
         </div>
       </div>
+    </header>
 
       <div
         className={cn(
           "fixed inset-x-0 bottom-0 top-18 z-40 overflow-y-auto border-t border-line bg-canvas px-5 pb-10 pt-2 transition-all duration-200 lg:hidden",
           open
             ? "pointer-events-auto opacity-100"
-            : "pointer-events-none -translate-y-1 opacity-0",
+            : "pointer-events-none invisible -translate-y-1 opacity-0",
         )}
+        aria-hidden={!open}
       >
         <nav className="flex flex-col">
           {mainNav.map((item, index) => (
@@ -162,6 +165,6 @@ export function Header() {
           {tc("start")}
         </ButtonLink>
       </div>
-    </header>
+    </>
   );
 }
