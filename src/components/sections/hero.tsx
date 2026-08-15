@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { ArrowRight } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button";
@@ -12,14 +13,22 @@ export function Hero() {
 
   return (
     <section className="hero-film">
+      <Image
+        src="/hero/hero-poster.jpg"
+        alt=""
+        fill
+        priority
+        sizes="100vw"
+        className="hero-film-poster"
+      />
       <video
         className="hero-film-video"
         autoPlay
         muted
         loop
         playsInline
-        preload="metadata"
-        poster="/renders/work-1.webp"
+        preload="auto"
+        poster="/hero/hero-poster.jpg"
         aria-hidden
       >
         <source src="/hero/hero-video.mp4" type="video/mp4" />
