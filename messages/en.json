@@ -1,0 +1,743 @@
+{
+  "meta": {
+    "title": "Cyber Render — Network rendering & render workstation rental",
+    "description": "High-performance rendering, remote workstations and render farm capacity for architects, interior designers, 3D artists and studios. Baku, Azerbaijan.",
+    "titleTemplate": "{page} | Cyber Render"
+  },
+  "nav": {
+    "services": "Services",
+    "systems": "Systems",
+    "pricing": "Pricing",
+    "software": "Software",
+    "how": "How it works",
+    "cases": "Case Studies",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "signIn": "Sign in",
+    "dashboard": "Dashboard"
+  },
+  "common": {
+    "cta": {
+      "start": "Start rendering",
+      "pricing": "View rates",
+      "sendProject": "Send the project",
+      "selectSystem": "Choose a system",
+      "freeTest": "Free test render",
+      "calculate": "Estimate render time",
+      "whatsapp": "Message on WhatsApp",
+      "all": "All",
+      "more": "Learn more",
+      "back": "Back"
+    },
+    "perHour": "AZN / hour",
+    "onRequest": "On request",
+    "perProject": "Per project",
+    "badgeNew": "NEW",
+    "badgePopular": "POPULAR",
+    "machines": "machines",
+    "machine": "machine",
+    "cores": "Cores / Threads",
+    "ram": "RAM",
+    "cpu": "Processor",
+    "price": "Price",
+    "plan": "Plan",
+    "loading": "Loading…"
+  },
+  "hero": {
+    "eyebrow": "Cyber Render",
+    "titleTop": "Don't wait on the render.",
+    "titleAccent": "Keep creating.",
+    "subtitle": "Cyber Render is a high-performance render and workstation service for architects, interior designers, 3D artists and studios.",
+    "slogan": "Power for heavy projects. Faster renders with Cyber Render.",
+    "stage": {
+      "scene": "Scene",
+      "wire": "wireframe",
+      "beauty": "beauty",
+      "compare": "Compare the wireframe pass with the final frame",
+      "frames": "frames",
+      "elapsed": "elapsed",
+      "nodes": "nodes",
+      "threads": "threads"
+    },
+    "stats": {
+      "machines": {
+        "value": "40",
+        "label": "render machines"
+      },
+      "threads": {
+        "value": "160",
+        "label": "parallel threads"
+      },
+      "ram": {
+        "value": "128 GB",
+        "label": "RAM (Studio)"
+      },
+      "price": {
+        "value": "3 AZN",
+        "label": "hourly entry price"
+      }
+    },
+    "ticker": [
+      "3ds Max 2025",
+      "Maya 2025",
+      "Cinema 4D 2025",
+      "Blender 4.4",
+      "Lumion 2024",
+      "Twinmotion 2025.1",
+      "D5 Render",
+      "Unreal Engine"
+    ]
+  },
+  "about": {
+    "eyebrow": "What is Cyber Render?",
+    "title": "If your computer isn't enough, your project doesn't have to stop.",
+    "text": "Cyber Render is a technology platform for rendering heavy 3D projects, using high-performance workstations, and renting render resources.",
+    "text2": "Remote workstations and network rendering have been running from the same fleet in Baku since 2023.",
+    "benefits": [
+      {
+        "title": "More power",
+        "text": "Heavy scenes render on high-core systems."
+      },
+      {
+        "title": "Less waiting",
+        "text": "The render runs on our machines — you keep working on yours."
+      },
+      {
+        "title": "Lower hardware cost",
+        "text": "You pay only for the hours you need."
+      }
+    ],
+    "goals": {
+      "title": "What we're set up to do",
+      "items": [
+        "Split render time across parallel machines instead of queueing on one",
+        "Replace hardware purchases with hourly rental, from 3 AZN an hour",
+        "Give courses and studios several machines at the same time",
+        "Cut pre-render setup by keeping the software installed and ready"
+      ]
+    }
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Services",
+    "subtitle": "Render, remote workstation, farm, build and upgrade — in one place.",
+    "items": {
+      "render": {
+        "title": "Render",
+        "summary": "Rendering 3D projects — still, animation, interior, exterior, batch.",
+        "cta": "View render service"
+      },
+      "workstation": {
+        "title": "Workstation / Remote PC",
+        "summary": "Remote access to powerful systems. Plans: Solo, Turbo, Prime, Studio, Cluster.",
+        "cta": "Choose a system"
+      },
+      "farm": {
+        "title": "Render Farm",
+        "summary": "Multiple systems — for large and animation projects.",
+        "cta": "Request the farm"
+      },
+      "build": {
+        "title": "Build",
+        "summary": "Custom PC builds: Workstation, Render PC, 3D/Animation PC, Gaming PC.",
+        "cta": "Order a build"
+      },
+      "upgrade": {
+        "title": "Upgrade",
+        "summary": "Upgrade your current system: RAM, GPU, CPU, SSD, cooling, PSU.",
+        "cta": "Audit my system"
+      },
+      "software": {
+        "title": "Software",
+        "summary": "The software actually installed on the render machines.",
+        "cta": "Software list"
+      }
+    },
+    "other": {
+      "eyebrow": "Other services",
+      "title": "What else we do",
+      "items": {
+        "upgrade": {
+          "title": "PC Upgrade",
+          "text": "We upgrade your current components to improve rendering speed and everyday workflow performance."
+        },
+        "build": {
+          "title": "PC Build",
+          "text": "We build reliable, high-performance workstations from scratch for your workload."
+        },
+        "setup": {
+          "title": "Software Setup",
+          "text": "We install, configure and optimise software stacks tailored to your production pipeline."
+        },
+        "consulting": {
+          "title": "Consulting",
+          "text": "Expert guidance for project planning, technical decisions and performance optimisation."
+        }
+      }
+    }
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "What's behind this power?",
+    "subtitle": "Real systems — CPU, RAM and machine count match the rate card.",
+    "labels": {
+      "cpu": "Processor",
+      "cores": "Cores / Threads",
+      "ram": "Memory",
+      "machines": "Machines",
+      "network": "Network",
+      "storage": "Storage"
+    },
+    "values": {
+      "network": "Local high-speed network",
+      "storage": "NVMe SSD",
+      "ramUnspecified": "Matched to project"
+    },
+    "lineup": "Processor line-up",
+    "fleet": {
+      "machines": "machines in parallel, peak",
+      "threads": "threads in parallel, peak",
+      "ram": "memory, peak"
+    }
+  },
+  "selector": {
+    "eyebrow": "Choose a system",
+    "title": "Choose a system",
+    "subtitle": "Tell us what you do and how heavy the project is — we show the matching plan.",
+    "step1": "What are you working on?",
+    "step2": "How heavy is the project?",
+    "result": "Recommended plan",
+    "reset": "Back to default",
+    "defaultHint": "Starting point: 3D / interior, medium weight.",
+    "workloads": {
+      "interior": {
+        "label": "3D / Interior",
+        "hint": "Still frames, visualisation"
+      },
+      "heavyScene": {
+        "label": "Heavy scene",
+        "hint": "High resolution, dense assets"
+      },
+      "animation": {
+        "label": "Animation",
+        "hint": "Frame sequences, walkthroughs"
+      },
+      "vray": {
+        "label": "V-Ray",
+        "hint": "On 3ds Max / Maya"
+      },
+      "corona": {
+        "label": "Corona",
+        "hint": "CPU-based rendering"
+      },
+      "blender": {
+        "label": "Blender",
+        "hint": "Cycles / Eevee"
+      }
+    },
+    "weights": {
+      "medium": {
+        "label": "Medium",
+        "hint": "Single frame, standard scene"
+      },
+      "heavy": {
+        "label": "Heavy",
+        "hint": "High resolution, many assets"
+      },
+      "extreme": {
+        "label": "Very heavy",
+        "hint": "Long sequences, massive scenes"
+      }
+    },
+    "reasons": {
+      "medium": "A balanced pick for a medium scene — you don't pay for headroom you won't use.",
+      "heavy": "Twice the threads: on CPU renders the time drops in proportion.",
+      "extreme": "Frames split across machines in parallel — built for the heaviest sequences."
+    }
+  },
+  "software": {
+    "eyebrow": "Software",
+    "title": "Software actually installed",
+    "subtitle": "The list comes from the render PC desktop. Only software that is really installed is shown.",
+    "categories": {
+      "3d": "3D & Animation",
+      "cad": "CAD & Architecture",
+      "realtime": "Real-time & Visualisation",
+      "post": "Design & post",
+      "tools": "Tools"
+    },
+    "note": "Supported versions and renderer compatibility are confirmed per order.",
+    "count": "{count} applications"
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Rates",
+    "subtitle": "Prices come from the official rate card.",
+    "tableView": "Table",
+    "cardView": "Cards",
+    "columns": {
+      "plan": "Plan",
+      "machines": "Machines",
+      "cpu": "Processor",
+      "ram": "RAM",
+      "price": "Price"
+    },
+    "farmPower": "Maximum power",
+    "items": {
+      "solo": {
+        "tagline": "14 cores / 20 threads — single interior frames and course work.",
+        "bestFor": [
+          "Still render",
+          "Interior",
+          "Course work"
+        ]
+      },
+      "turbo": {
+        "tagline": "16 cores / 32 threads — everyday V-Ray and Corona work.",
+        "bestFor": [
+          "Exterior",
+          "V-Ray / Corona",
+          "Multiple frames"
+        ]
+      },
+      "prime": {
+        "tagline": "Threadripper 9970X with 32 GB — heavy scenes and batch renders.",
+        "bestFor": [
+          "Heavy scene",
+          "High resolution",
+          "Batch render"
+        ]
+      },
+      "studio": {
+        "tagline": "128 threads and 128 GB — the heaviest single-machine work.",
+        "bestFor": [
+          "Animation",
+          "Very heavy scene",
+          "Studio work"
+        ]
+      },
+      "cluster": {
+        "tagline": "Five machines, 160 threads — frames split in parallel.",
+        "bestFor": [
+          "Animation",
+          "Deadlines",
+          "Frame splitting"
+        ]
+      },
+      "render-farm": {
+        "tagline": "Forty machines — long sequences and production delivery.",
+        "bestFor": [
+          "Feature animation",
+          "Production",
+          "Bulk delivery"
+        ]
+      }
+    }
+  },
+  "calculator": {
+    "eyebrow": "Estimator",
+    "title": "Estimate your render time and cost",
+    "subtitle": "Enter the per-frame time you get on your own machine — we'll show the expected time and price on each system.",
+    "yourCpu": "Cores in your machine",
+    "frames": "Number of frames",
+    "minutesPerFrame": "Minutes per frame on your machine",
+    "yourTime": "On your machine",
+    "onCyber": "On Cyber Render",
+    "estCost": "Estimated cost",
+    "speedup": "{times}× faster",
+    "disclaimer": "These figures are an estimate based on thread count. Real timings depend on the scene, renderer and settings — for an exact number we offer a free test render.",
+    "hours": "h",
+    "minutes": "min",
+    "days": "d"
+  },
+  "steps": {
+    "eyebrow": "How it works",
+    "title": "How it works",
+    "items": {
+      "send": {
+        "title": "Send the project",
+        "text": "Upload a project prepared in supported software."
+      },
+      "select": {
+        "title": "Choose a system",
+        "text": "Pick the workstation or render resource that fits the project."
+      },
+      "render": {
+        "title": "Render",
+        "text": "Get a faster result with Cyber Render power."
+      }
+    },
+    "cta": "Send your first project"
+  },
+  "advantages": {
+    "eyebrow": "Why Cyber Render?",
+    "title": "Why Cyber Render?",
+    "items": {
+      "faster": {
+        "title": "Faster",
+        "text": "Heavy projects move onto high-performance systems."
+      },
+      "resources": {
+        "title": "More resources",
+        "text": "No RAM, CPU or GPU ceiling."
+      },
+      "cheaper": {
+        "title": "Lower cost",
+        "text": "You pay only when you need it."
+      },
+      "workflow": {
+        "title": "A smoother workflow",
+        "text": "Keep working on your own computer while the render runs."
+      },
+      "deadline": {
+        "title": "Closer to the deadline",
+        "text": "Faster delivery."
+      }
+    }
+  },
+  "beforeAfter": {
+    "eyebrow": "Before / After",
+    "title": "Same scene, two different waits",
+    "subtitle": "This comparison will be filled with a measured benchmark — we don't publish invented numbers.",
+    "yourPc": "Your machine",
+    "cyberRender": "Cyber Render",
+    "howTo": "Enter how long one frame takes on your computer, the frame count and your cores. Then press the button — the Cyber Render estimate appears on the right.",
+    "resultHint": "Press the button on the left — the estimate will show here.",
+    "pending": "Awaiting measured results",
+    "pendingNote": "This block fills in once the Cyber Render team supplies a measured benchmark.",
+    "cta": "Estimate render time"
+  },
+  "gallery": {
+    "eyebrow": "The fleet",
+    "title": "Where the render actually runs",
+    "subtitle": "Network render machines, cabling and cooling.",
+    "placeholderNote": "These photographs are temporary stand-ins (Unsplash) and will be replaced with Cyber Render's own machine room and project renders."
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "They trust us with the render",
+    "pending": "Awaiting real client testimonials",
+    "pendingNote": "This section goes live once approved quotes with photo, name, profession and project type are provided.",
+    "mockNote": "Sample quotes — to be replaced with approved client material.",
+    "project": "Project",
+    "items": {
+      "leyla": {
+        "role": "Interior designer, Baku",
+        "project": "Residential interior",
+        "quote": "I used to leave heavy Corona scenes running overnight on my own machine. After sending the job to Studio I kept modelling until morning — the frames were ready when I came back."
+      },
+      "rauf": {
+        "role": "Architect",
+        "project": "Villa exterior",
+        "quote": "When the deadline is tight, Cluster splits the frames. We didn't sit in a queue on delivery day — the client saw the shots on time."
+      },
+      "nigar": {
+        "role": "3D artist",
+        "project": "Animation / walkthrough",
+        "quote": "A walkthrough used to take two days at home. On Cyber Render the same scene dropped to a few hours, and I spent that time laying out the next shot."
+      }
+    }
+  },
+  "cases": {
+    "eyebrow": "Case Studies",
+    "title": "Project, problem, system, result",
+    "subtitle": "Every case follows the same structure: project → problem → system used → result (time/savings) → Before/After.",
+    "empty": "Real project data is required — we don't publish invented numbers or sample cases.",
+    "labels": {
+      "project": "Project",
+      "problem": "Problem",
+      "system": "System used",
+      "result": "Result",
+      "resultHint": "Time / savings",
+      "beforeAfter": "Before / After",
+      "client": "Client",
+      "software": "Software",
+      "duration": "Render time",
+      "saving": "Saving"
+    },
+    "readMore": "Read the case",
+    "allCases": "All case studies"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "subtitle": "Can't find your answer? Message us directly — we reply within 24 hours.",
+    "searchPlaceholder": "Search questions…",
+    "noResults": "No matching questions.",
+    "categories": {
+      "general": "General",
+      "render": "Rendering",
+      "systems": "Systems",
+      "files": "Files",
+      "price": "Pricing",
+      "support": "Support"
+    },
+    "items": {
+      "general": [
+        {
+          "q": "What is Cyber Render?",
+          "a": "Cyber Render is a technology platform for rendering heavy 3D projects, using high-performance workstations and renting render capacity. Since 2023 we have combined remote rendering and network rendering on one platform in Azerbaijan."
+        },
+        {
+          "q": "How does the service work?",
+          "a": "Three steps: you send the project, we match a system to the weight of your scene, and the render runs on our machines. You keep working on your own computer meanwhile."
+        },
+        {
+          "q": "Who is it for?",
+          "a": "Architects, interior designers, 3D artists, animation studios, educational institutions and training courses."
+        },
+        {
+          "q": "Do I need to buy a powerful computer?",
+          "a": "No — that is exactly the point. You rent the power you need at the moment you need it, without a large hardware investment."
+        }
+      ],
+      "render": [
+        {
+          "q": "Which applications are supported?",
+          "a": "Installed on our machines: 3ds Max 2025, Maya 2025, Cinema 4D 2025, Blender 4.4, ZBrush 2025.1, AutoCAD, Revit, Archicad, SketchUp, SOLIDWORKS, Lumion, Twinmotion, D5 Render, Unreal Engine, the Adobe 2025 suite, CorelDRAW, DaVinci Resolve and other supported tools. The full list is in the Software section."
+        },
+        {
+          "q": "Is 3ds Max with Corona / V-Ray supported?",
+          "a": "Yes. Corona 12 and V-Ray 7 are installed on 3ds Max 2025. For other plugin or version combinations, please confirm with us in advance."
+        },
+        {
+          "q": "Do you accept Blender projects?",
+          "a": "Yes, Blender 4.4 is installed. We render both Cycles and Eevee scenes."
+        },
+        {
+          "q": "Can you render animation?",
+          "a": "Yes. For animation we recommend the Cluster and Render Farm plans — frames are split across machines and rendered in parallel."
+        },
+        {
+          "q": "What do you recommend for very heavy scenes?",
+          "a": "The Threadripper-based Prime and Studio systems, or Cluster for parallel rendering. Send us the scene and we'll pick the configuration together."
+        }
+      ],
+      "systems": [
+        {
+          "q": "Which machines are available?",
+          "a": "Intel 14600K (14/20), Ryzen 9950X (16/32), Threadripper 9970X (32/64), Threadripper 9980X (64/128), a 5× Ryzen 9950X cluster and a 40-machine render farm."
+        },
+        {
+          "q": "Should I choose CPU or GPU rendering?",
+          "a": "It depends on your renderer. Corona is CPU-only; V-Ray, Cycles and real-time engines benefit from the GPU. Tell us about your project and we'll recommend the right system."
+        },
+        {
+          "q": "How much RAM is available?",
+          "a": "Prime has 32 GB and Studio has 128 GB. If you need more, contact us before booking."
+        },
+        {
+          "q": "How do I pick the right system?",
+          "a": "Use the short selector in the “Choose a system” section — pick what you are working on and how heavy the scene is, and we'll show the matching plan."
+        }
+      ],
+      "files": [
+        {
+          "q": "How do I send files?",
+          "a": "Via WhatsApp, Google Drive or any other cloud link. For large projects we provide a dedicated upload link."
+        },
+        {
+          "q": "Do I need to send textures and assets?",
+          "a": "Yes. Archive and send all textures, proxies and external assets so the scene renders correctly (for 3ds Max we recommend Archive / Resource Collector)."
+        },
+        {
+          "q": "Is there a file size limit?",
+          "a": "There is no standard limit; for very large projects we agree on the transfer method in advance."
+        },
+        {
+          "q": "Is my project safe?",
+          "a": "Yes. Your projects are used only for the render process and are never shared with third parties. We sign an NDA on request."
+        },
+        {
+          "q": "How long are files kept?",
+          "a": "Project files are kept for an agreed period after delivery and then removed from our systems. Contact us for the exact retention period."
+        }
+      ],
+      "price": [
+        {
+          "q": "How is the price calculated?",
+          "a": "By the hour. You pay only for the time the system actually renders — Solo starts at 3 AZN per hour."
+        },
+        {
+          "q": "What is included in the hourly rate?",
+          "a": "The full power of the chosen system, the installed software stack and technical support."
+        },
+        {
+          "q": "Is there a minimum duration?",
+          "a": "A minimum duration may apply to very small jobs — it is confirmed when you order."
+        },
+        {
+          "q": "Do you offer special pricing for large projects?",
+          "a": "Yes. We prepare individual quotes for Render Farm work and ongoing collaborations."
+        }
+      ],
+      "support": [
+        {
+          "q": "What happens if something fails during the render?",
+          "a": "We stop the process, identify the cause and contact you. Render time is not charged for technical problems on our side."
+        },
+        {
+          "q": "What if there is a plugin or version mismatch?",
+          "a": "If we detect a mismatch when opening the scene, we notify you and propose the possible fixes."
+        },
+        {
+          "q": "Can you check the scene before the full render?",
+          "a": "Yes. We run a test frame or a free test render and confirm the result with you before committing to the full job."
+        }
+      ]
+    }
+  },
+  "freeTest": {
+    "eyebrow": "Free test render",
+    "title": "Try first. Decide after.",
+    "text": "Test a scene from your project for free and compare it with your own computer.",
+    "points": [
+      "One frame, full quality",
+      "A measured time comparison",
+      "No payment"
+    ],
+    "cta": "Request a free test render",
+    "howTo": "Enter how long one frame takes on your computer, the frame count and your cores. Then press calculate — the estimate appears on the right.",
+    "resultHint": "Press the button on the left — the estimate will show here."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Is your next project ready?",
+    "subtitle": "Keep creating instead of waiting on the render.",
+    "phone": "Phone / WhatsApp",
+    "email": "Email",
+    "address": "Address",
+    "addressValue": "6 Uzeyir Hajibeyov, Baku, Azerbaijan",
+    "social": "Social",
+    "hours": "Response time",
+    "hoursValue": "We reply to every request within 24 hours",
+    "form": {
+      "title": "Project enquiry",
+      "name": "Full name",
+      "namePlaceholder": "Your name",
+      "contact": "Phone or email",
+      "contactPlaceholder": "+994 __ ___ __ __",
+      "software": "Software you use",
+      "softwarePlaceholder": "e.g. 3ds Max + Corona",
+      "plan": "Plan you're interested in",
+      "planAny": "Not decided yet",
+      "message": "About the project",
+      "messagePlaceholder": "Scene size, frame count, deadline…",
+      "submit": "Send the project",
+      "submitting": "Sending…",
+      "successTitle": "Your enquiry is ready",
+      "successText": "We're opening your message in WhatsApp — just press send.",
+      "openWhatsapp": "Continue in WhatsApp",
+      "reset": "New enquiry",
+      "errors": {
+        "name": "Please enter your name",
+        "contact": "Please enter a phone number or email",
+        "message": "Please describe your project briefly"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Power for heavy projects. Faster renders with Cyber Render.",
+    "navTitle": "Navigation",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact",
+    "rights": "All rights reserved.",
+    "madeIn": "Baku, Azerbaijan"
+  },
+  "auth": {
+    "demoNotice": "Demo mode — no real authentication backend is connected yet.",
+    "signIn": {
+      "title": "Sign in to your account",
+      "subtitle": "Track your render jobs and balance.",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign in",
+      "noAccount": "Don't have an account?",
+      "register": "Create one",
+      "forgot": "Forgot your password?",
+      "demoHint": "Any email and password will open the demo dashboard."
+    },
+    "signUp": {
+      "title": "Create an account",
+      "subtitle": "It takes a few seconds to send your first project.",
+      "name": "Full name",
+      "submit": "Create account",
+      "hasAccount": "Already have an account?",
+      "signIn": "Sign in"
+    },
+    "signOut": "Sign out"
+  },
+  "dashboard": {
+    "title": "Render dashboard",
+    "welcome": "Welcome, {name}",
+    "demoNotice": "This dashboard runs on demo data.",
+    "stats": {
+      "activeJobs": "Active jobs",
+      "completed": "Completed renders",
+      "hoursUsed": "Hours used",
+      "balance": "Balance"
+    },
+    "jobs": {
+      "title": "Render jobs",
+      "columns": {
+        "project": "Project",
+        "plan": "System",
+        "frames": "Frames",
+        "progress": "Progress",
+        "status": "Status",
+        "cost": "Cost"
+      },
+      "status": {
+        "running": "Running",
+        "queued": "Queued",
+        "done": "Done",
+        "failed": "Failed"
+      }
+    },
+    "newJob": "Submit a new render",
+    "nav": {
+      "overview": "Overview",
+      "jobs": "Jobs",
+      "billing": "Billing",
+      "settings": "Settings"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you're looking for has moved or never existed.",
+    "cta": "Back to home"
+  },
+  "pages": {
+    "pricing": {
+      "title": "Pricing",
+      "lead": "Six systems, one rule: you pay for the hours the render actually runs."
+    },
+    "services": {
+      "title": "Services",
+      "lead": "From rendering to system builds — the technical load stays on our side."
+    },
+    "software": {
+      "title": "Software",
+      "lead": "The complete list of applications actually installed on our render machines."
+    },
+    "cases": {
+      "title": "Case Studies",
+      "lead": "Project → problem → system → result (time/savings) → Before/After. Real data only."
+    },
+    "faq": {
+      "title": "FAQ",
+      "lead": "The most common questions about rendering, systems, files and pricing."
+    },
+    "contact": {
+      "title": "Contact",
+      "lead": "Keep creating instead of waiting on the render."
+    }
+  }
+}

@@ -1,0 +1,1172 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /*
+   * Brand palette. Mint is sampled from the official logo; everything else is
+   * a green-tinted neutral ramp so the dark UI reads as one material rather
+   * than gray cards on a black page.
+   */
+  --color-mint-50: #f2ffec;
+  --color-mint-100: #deffd4;
+  --color-mint-200: #c4f6b2;
+  --color-mint-300: #a5ec8c;
+  --color-mint-400: #7edd5c;
+  --color-mint-500: #5fd137;
+  --color-mint-600: #46a824;
+  --color-mint-700: #35801d;
+  --color-mint-800: #275f16;
+  --color-mint-900: #1a400f;
+
+  --color-ink-50: #f4f5f2;
+  --color-ink-100: #e5e8e3;
+  --color-ink-200: #c6ccc4;
+  --color-ink-300: #9aa398;
+  --color-ink-400: #6e766d;
+  --color-ink-500: #3a413a;
+  --color-ink-600: #262b26;
+  --color-ink-700: #1c201c;
+  --color-ink-800: #151815;
+  --color-ink-900: #0e100e;
+  --color-ink-950: #090b09;
+
+  --color-flame-400: #fb8a3c;
+  --color-flame-500: #f86807;
+  --color-flame-600: #d45605;
+
+  /* Semantic tokens — resolved per theme below. */
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-well: var(--well);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-heading: var(--heading);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-contrast: var(--accent-contrast);
+
+  /*
+   * IBM Plex — one foundry, three cuts. Serif for the rare display line
+   * (hero, money). Sans for everything a person reads. Mono for specs.
+   * Inter + Unbounded is the current default AI landing pair; this is not.
+   * All three cover Latin, Latin-ext (Azerbaijani) and Cyrillic.
+   */
+  --font-display: var(--font-plex-serif), "Iowan Old Style", "Times New Roman", serif;
+  --font-sans: var(--font-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, "SF Mono", monospace;
+
+  /* Squared-off geometry: the brand marks have flat, cut terminals. */
+  --radius-card: 0.125rem;
+  --radius-btn: 0.1875rem;
+
+  --animate-pulse-ring: pulse-ring 2.4s ease-out infinite;
+  --animate-blink: blink 1.1s step-end infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ring-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* A bucket resolving across its own tile, the way a CPU render fills in. */
+@keyframes bucket-scan {
+  0% {
+    left: 0;
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    left: 100%;
+    opacity: 0.25;
+  }
+}
+
+/*
+ * Theme definitions.
+ *
+ * Dark is the primary theme — it is what the brand mark was drawn for and what
+ * render work photographs against. Light is a fully supported alternate, not an
+ * afterthought: the same tonal relationships, inverted.
+ */
+:root,
+.dark {
+  color-scheme: dark;
+  --canvas: #080a08;
+  --surface: #0d100d;
+  --surface-2: #141814;
+  --well: #050605;
+  --line: #232a24;
+  --line-strong: #3b453c;
+  --body: #b0baad;
+  --muted: #7d877b;
+  --heading: #eff3ec;
+  --accent: #a5ec8c;
+  --accent-soft: rgba(126, 221, 92, 0.14);
+  --accent-contrast: #080a08;
+  --grid-line: rgba(165, 236, 140, 0.05);
+  --glow: rgba(126, 221, 92, 0.1);
+  --bleed: rgba(95, 209, 55, 0.16);
+  --hover: rgba(165, 236, 140, 0.035);
+  --led: #7edd5c;
+}
+
+.light {
+  color-scheme: light;
+  --canvas: #f7f8f5;
+  --surface: #ffffff;
+  --surface-2: #eef0eb;
+  --well: #e7e9e3;
+  --line: #dfe3db;
+  --line-strong: #bcc3b8;
+  --body: #464d44;
+  --muted: #6b7568;
+  --heading: #101310;
+  --accent: #2c7317;
+  --accent-soft: rgba(44, 115, 23, 0.09);
+  --accent-contrast: #f2ffec;
+  --grid-line: rgba(16, 19, 16, 0.05);
+  --glow: rgba(70, 168, 36, 0.1);
+  --bleed: rgba(70, 168, 36, 0.13);
+  --hover: rgba(16, 19, 16, 0.025);
+  --led: #46a824;
+
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-well: var(--well);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-heading: var(--heading);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-contrast: var(--accent-contrast);
+}
+
+@layer base {
+  * {
+    border-color: var(--line);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--body);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /*
+   * Sub-heads are Inter, not the display face. The display face earns its
+   * presence by being rare.
+   */
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--heading);
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background-color: var(--color-mint-300);
+    color: #090b09;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--canvas);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--line-strong);
+    border-radius: 99px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--muted);
+  }
+}
+
+@layer components {
+  .container-page {
+    width: 100%;
+    margin-inline: auto;
+    max-width: 84rem;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .container-page {
+      padding-inline: 2.5rem;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .container-page {
+      padding-inline: 3.5rem;
+    }
+  }
+
+  /*
+   * Vertical rhythm is weighted by content, not applied uniformly. A section
+   * carrying a rate table gets more room than one carrying a sentence; a
+   * section that continues the one above it gets less.
+   */
+  .section {
+    padding-block: 4.5rem;
+  }
+
+  .section-sm {
+    padding-block: 3.25rem;
+  }
+
+  .section-lg {
+    padding-block: 5.5rem;
+  }
+
+  /*
+   * A section that continues directly from the masthead above it — its own
+   * heading has been suppressed, so it should not also reserve the empty space
+   * that heading would have occupied.
+   */
+  .section-flush {
+    padding-block: 2.5rem 4.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .section-flush {
+      padding-block: 3.5rem 6.5rem;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .section {
+      padding-block: 6.5rem;
+    }
+
+    .section-sm {
+      padding-block: 4.5rem;
+    }
+
+    .section-lg {
+      padding-block: 8.5rem;
+    }
+  }
+
+  /*
+   * Full-bleed film hero. Type is forced light so it holds over the video in
+   * both themes; the rest of the page keeps its own tokens.
+   */
+  .hero-film {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    /* Sit under the fixed header — main has pt-18, so pull the film back up. */
+    margin-top: -4.5rem;
+    background-color: #0a0a0a;
+    --heading: #f4f5f2;
+    --body: #eceee9;
+    --muted: rgba(244, 245, 242, 0.62);
+    --line: rgba(255, 255, 255, 0.12);
+    --line-strong: rgba(255, 255, 255, 0.32);
+  }
+
+  .hero-film-video,
+  .hero-film-poster {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .hero-film-shade {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(
+        to bottom,
+        rgba(6, 8, 6, 0.42) 0%,
+        rgba(6, 8, 6, 0.5) 38%,
+        rgba(6, 8, 6, 0.78) 100%
+      );
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-film-video {
+      display: none;
+    }
+
+    .hero-film {
+      background-image: url("/renders/work-1.webp");
+      background-size: cover;
+      background-position: center;
+    }
+  }
+  .display-1 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    color: var(--heading);
+    text-wrap: balance;
+    font-size: clamp(2.15rem, 5vw, 4.15rem);
+    line-height: 1.06;
+    letter-spacing: -0.022em;
+  }
+
+  /*
+   * Homepage and inner section titles. Plex Sans, not the serif — a page of
+   * display serifs is as loud as a page of Unbounded.
+   */
+  .section-title {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    color: var(--heading);
+    text-wrap: balance;
+    font-size: clamp(1.5rem, 2.4vw, 2.125rem);
+    line-height: 1.15;
+    letter-spacing: -0.022em;
+  }
+
+  /*
+   * The about thesis — larger than a section title, still sans, so it reads
+   * as a statement rather than another heading in the page stack.
+   */
+  .about-title {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    color: var(--heading);
+    text-wrap: balance;
+    font-size: clamp(1.85rem, 3.4vw, 2.75rem);
+    line-height: 1.1;
+    letter-spacing: -0.032em;
+  }
+
+  /*
+   * Advantage titles sit at poster scale so five reasons can fill the
+   * section instead of clustering as a paragraph list.
+   */
+  .advantage-lead {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    color: var(--heading);
+    text-wrap: balance;
+    font-size: clamp(1.7rem, 3.1vw, 2.45rem);
+    line-height: 1.05;
+    letter-spacing: -0.038em;
+  }
+
+  .display-3 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 1.0625rem;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    color: var(--heading);
+  }
+
+  @media (min-width: 768px) {
+    .display-3 {
+      font-size: 1.1875rem;
+    }
+  }
+
+  /* Standfirst under a display line. */
+  .lede {
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    color: var(--body);
+  }
+
+  @media (min-width: 768px) {
+    .lede {
+      font-size: 1.125rem;
+    }
+  }
+
+  /*
+   * The annotation voice — one definition instead of the same six utilities
+   * repeated at twenty call sites.
+   */
+  .label {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    line-height: 1.4;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+
+  .meta {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+
+  .figure-lg {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(1.75rem, 2.6vw, 2.25rem);
+    line-height: 1;
+    letter-spacing: -0.028em;
+    color: var(--heading);
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+
+  /* Unit rides small and low next to a figure so the numeral stays the event. */
+  .figure-unit {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /*
+   * Outlined numerals for the hardware lineup — MegaRender's step numbers,
+   * drawn in this typeface so they read as a fleet index, not a process kit.
+   */
+  .figure-outline {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: clamp(3.25rem, 5.2vw, 5rem);
+    line-height: 0.92;
+    letter-spacing: -0.05em;
+    color: transparent;
+    -webkit-text-stroke: 1px color-mix(in oklab, var(--heading) 72%, transparent);
+  }
+
+  .service-index {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: clamp(2.5rem, 3.4vw, 3.25rem);
+    line-height: 0.9;
+    letter-spacing: -0.05em;
+    color: transparent;
+    -webkit-text-stroke: 1px color-mix(in oklab, var(--heading) 55%, transparent);
+  }
+
+  .service-mark {
+    background-color: #dffcd8;
+  }
+
+  .fleet-arc {
+    position: absolute;
+    top: 0.55rem;
+    left: 5.25rem;
+    width: calc(100% - 2.5rem);
+    height: 3.25rem;
+    overflow: visible;
+    color: color-mix(in oklab, var(--heading) 45%, transparent);
+    pointer-events: none;
+  }
+
+  .fleet-arc path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.15;
+    stroke-dasharray: 2.5 5;
+    stroke-linecap: round;
+  }
+
+  /*
+   * Section surfaces. The page alternates between these so it reads as a
+   * sequence of rooms rather than one endless panel. `.surface-contrast` flips
+   * the whole token set, which gives the same light/dark alternation in both
+   * themes.
+   */
+  .surface-deep {
+    background-color: var(--canvas);
+  }
+
+  .surface-raised {
+    background-color: var(--surface);
+  }
+
+  /*
+   * Tailwind resolves its `--color-*` tokens on :root, so a nested section has
+   * to override both the raw semantic vars (used directly by base styles) and
+   * the `--color-*` aliases the utilities actually read.
+   */
+  .surface-contrast {
+    color-scheme: light;
+    --canvas: #f2f1ec;
+    --surface: #fbfbf8;
+    --surface-2: #e6e5de;
+    --well: #dedcd3;
+    --line: #d5d2c9;
+    --line-strong: #b2ada1;
+    --body: #45443e;
+    --muted: #6f6b62;
+    --heading: #12120e;
+    --accent: #2a6b16;
+    --accent-soft: rgba(42, 107, 22, 0.09);
+    --accent-contrast: #f4ffee;
+    --grid-line: rgba(18, 18, 14, 0.06);
+    --glow: rgba(42, 107, 22, 0.09);
+    --bleed: rgba(42, 107, 22, 0.1);
+    --hover: rgba(18, 18, 14, 0.03);
+    --led: #3f9720;
+
+    --color-canvas: var(--canvas);
+    --color-surface: var(--surface);
+    --color-surface-2: var(--surface-2);
+    --color-well: var(--well);
+    --color-line: var(--line);
+    --color-line-strong: var(--line-strong);
+    --color-body: var(--body);
+    --color-muted: var(--muted);
+    --color-heading: var(--heading);
+    --color-accent: var(--accent);
+    --color-accent-soft: var(--accent-soft);
+    --color-accent-contrast: var(--accent-contrast);
+
+    background-color: var(--canvas);
+    color: var(--body);
+  }
+
+  /*
+   * Rate card follows the page theme — no cream sheet in dark mode.
+   */
+  .rate-sheet {
+    --rate-ink: var(--heading);
+    --rate-paper: var(--surface);
+    --rate-rule: var(--line);
+    --rate-muted: var(--muted);
+    --rate-mint: var(--accent);
+    --rate-prime: var(--accent-soft);
+    background: var(--rate-paper);
+    color: var(--rate-ink);
+    border: 1px solid var(--line);
+    overflow: hidden;
+  }
+
+  .rate-sheet thead tr,
+  .rate-sheet tbody tr,
+  .rate-sheet article {
+    border-bottom: 1px solid var(--rate-rule);
+  }
+
+  .rate-sheet tbody tr:last-child,
+  .rate-sheet article:last-child {
+    border-bottom: 0;
+  }
+
+  .rate-sheet .rate-muted {
+    color: var(--rate-muted);
+  }
+
+  .rate-pill {
+    display: inline-flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0.4rem;
+    min-width: 9.5rem;
+    padding: 0.7rem 1.15rem;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--accent-contrast);
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .rate-pill:hover {
+    background: var(--color-mint-200);
+    color: #0a0c0a;
+  }
+
+  .rate-pill-unit {
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: lowercase;
+    opacity: 0.92;
+  }
+
+  .rate-badge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 0.25rem;
+    background: var(--heading);
+    color: var(--canvas);
+    padding: 0.15rem 0.45rem;
+    font-family: var(--font-sans);
+    font-size: 0.5625rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .rate-row-prime {
+    background: var(--rate-prime);
+    box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--rate-mint) 55%, transparent);
+  }
+
+  /* In light mode the same slot inverts, so the rhythm survives the toggle. */
+  .light .surface-contrast {
+    color-scheme: dark;
+    --canvas: #0b0e0b;
+    --surface: #111411;
+    --surface-2: #181c18;
+    --well: #070907;
+    --line: #262c26;
+    --line-strong: #3d473e;
+    --body: #b0baad;
+    --muted: #7d877b;
+    --heading: #eff3ec;
+    --accent: #a5ec8c;
+    --accent-soft: rgba(126, 221, 92, 0.14);
+    --accent-contrast: #0a0c0a;
+    --grid-line: rgba(165, 236, 140, 0.05);
+    --glow: rgba(126, 221, 92, 0.1);
+    --bleed: rgba(95, 209, 55, 0.16);
+    --hover: rgba(165, 236, 140, 0.035);
+    --led: #7edd5c;
+  }
+
+  /* Faint technical grid used as a section backdrop. */
+  .bg-grid {
+    background-image: linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 72px 72px;
+  }
+
+  .bg-grid-fade {
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+  }
+
+  /* Text link with a rule that draws in from the left. */
+  .link-rule {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0 1px;
+    transition: background-size 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .link-rule:hover {
+    background-size: 100% 1px;
+  }
+
+  /* Content stays visible where scroll-driven animations are unsupported. */
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+  }
+
+  .prose-case h2 {
+    margin-top: 2.5rem;
+    margin-bottom: 0.875rem;
+    font-size: 1.375rem;
+    letter-spacing: -0.022em;
+  }
+
+  .prose-case h2:first-child {
+    margin-top: 0;
+  }
+
+  .prose-case h3 {
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+    font-size: 1.0625rem;
+  }
+
+  .prose-case p {
+    margin-bottom: 1rem;
+    line-height: 1.75;
+    color: var(--body);
+  }
+
+  .prose-case ul,
+  .prose-case ol {
+    margin-bottom: 1.25rem;
+    padding-left: 1.25rem;
+    color: var(--body);
+  }
+
+  .prose-case ul {
+    list-style: disc;
+  }
+
+  .prose-case ol {
+    list-style: decimal;
+  }
+
+  .prose-case li {
+    margin-bottom: 0.5rem;
+    line-height: 1.7;
+  }
+
+  .prose-case img {
+    margin-block: 2rem;
+    border-radius: var(--radius-card);
+    border: 1px solid var(--line);
+  }
+
+  .prose-case a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .prose-case blockquote {
+    margin-block: 1.75rem;
+    border-left: 2px solid var(--accent);
+    padding-left: 1.25rem;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  .edge-fade-x {
+    mask-image: linear-gradient(
+      90deg,
+      transparent,
+      #000 8%,
+      #000 92%,
+      transparent
+    );
+  }
+
+  /* Soft hand-offs where imagery meets type. */
+  .edge-fade-l {
+    mask-image: linear-gradient(90deg, transparent, #000 45%, #000);
+  }
+
+  /*
+   * Imagery that has to dissolve on two edges at once — into the headline on
+   * the left, into the stat rail at the bottom.
+   */
+  .edge-fade-lb {
+    mask-image: linear-gradient(90deg, transparent, #000 48%, #000),
+      linear-gradient(180deg, #000 58%, transparent);
+    mask-composite: intersect;
+    -webkit-mask-composite: source-in;
+  }
+
+  .edge-fade-b {
+    mask-image: linear-gradient(180deg, #000 55%, transparent);
+  }
+
+  /*
+   * Hero: a render viewport instead of a decorated photograph. The left of the
+   * frame is the wireframe pass, the right is the finished frame, and the range
+   * input over the handle wipes between them. Everything else in the panel —
+   * the file bar, the buckets, the frame queue — is the readout a render
+   * actually gives you.
+   */
+  .render-stage {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--line);
+    background-color: var(--surface);
+    box-shadow: 0 30px 70px -45px rgba(0, 0, 0, 0.7);
+  }
+
+  .render-stage-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    border-bottom: 1px solid var(--line);
+    padding: 0.5rem 0.75rem;
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    line-height: 1.4;
+    white-space: nowrap;
+    color: var(--muted);
+  }
+
+  .render-stage-view {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    isolation: isolate;
+    background-color: var(--well);
+  }
+
+  @media (min-width: 1024px) {
+    .render-stage-view {
+      aspect-ratio: 16 / 11;
+    }
+  }
+
+  .render-stage-pass {
+    position: absolute;
+    inset: 0;
+  }
+
+  /* The wireframe pass is the same frame, unlit and clipped to the wipe. */
+  .render-stage-wire {
+    clip-path: inset(0 calc(100% - var(--split)) 0 0);
+  }
+
+  .render-stage-wire img {
+    filter: grayscale(1) brightness(0.5) contrast(1.3);
+  }
+
+  .render-stage-mesh {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    color: var(--color-mint-300);
+    opacity: 0.4;
+  }
+
+  /* Buckets only appear on the side that is still resolving. */
+  .render-stage-buckets {
+    position: absolute;
+    inset: 0;
+    clip-path: inset(0 0 0 var(--split));
+    pointer-events: none;
+  }
+
+  .render-stage-bucket {
+    position: absolute;
+    overflow: hidden;
+    border: 1px solid color-mix(in oklab, var(--color-mint-300) 75%, transparent);
+  }
+
+  .render-stage-bucket::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 1px;
+    background: var(--color-mint-200);
+    animation: bucket-scan 2.8s ease-in-out infinite;
+  }
+
+  .render-stage-bucket:nth-child(2)::after {
+    animation-duration: 3.6s;
+    animation-delay: -1.2s;
+  }
+
+  .render-stage-bucket:nth-child(3)::after {
+    animation-duration: 2.2s;
+    animation-delay: -0.6s;
+  }
+
+  .render-stage-bucket:nth-child(4)::after {
+    animation-duration: 4.1s;
+    animation-delay: -2.4s;
+  }
+
+  .render-stage-tag {
+    position: absolute;
+    bottom: 0.625rem;
+    z-index: 3;
+    padding: 0.15rem 0.4rem;
+    background-color: rgba(9, 11, 9, 0.72);
+    color: #eff3ec;
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .render-stage-handle {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--split);
+    z-index: 4;
+    width: 1px;
+    background-color: var(--color-mint-300);
+    pointer-events: none;
+  }
+
+  .render-stage-handle::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0.625rem;
+    height: 0.625rem;
+    transform: translate(-50%, -50%);
+    background-color: var(--color-mint-300);
+  }
+
+  /* A native range gives the wipe keyboard and touch support for free. */
+  .render-stage-range {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    appearance: none;
+    background: transparent;
+    cursor: col-resize;
+  }
+
+  .render-stage-range::-webkit-slider-thumb {
+    appearance: none;
+    width: 2.25rem;
+    height: 100vh;
+    background: transparent;
+  }
+
+  .render-stage-range::-moz-range-thumb {
+    width: 2.25rem;
+    height: 100vh;
+    border: 0;
+    background: transparent;
+  }
+
+  .render-stage-foot {
+    border-top: 1px solid var(--line);
+    padding: 0.7rem 0.75rem 0.8rem;
+  }
+
+  .render-stage-frames {
+    display: flex;
+    align-items: stretch;
+    gap: 2px;
+    height: 0.6875rem;
+  }
+
+  .render-stage-tick {
+    flex: 1;
+    background-color: var(--line);
+  }
+
+  .render-stage-tick-done {
+    background-color: color-mix(in oklab, var(--accent) 55%, transparent);
+  }
+
+  .render-stage-tick-active {
+    background-color: var(--accent);
+    animation: blink 1.1s step-end infinite;
+  }
+
+  /*
+   * Before/after board — same frame twice. The left pass is unlit, the right
+   * is the finished look. Times stay empty until a measured benchmark lands.
+   */
+  .scene-compare {
+    display: grid;
+    border: 1px solid var(--line);
+    overflow: hidden;
+  }
+
+  @media (min-width: 768px) {
+    .scene-compare {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .scene-compare-pane {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: #0c0c0c;
+  }
+
+  .scene-compare-pane + .scene-compare-pane {
+    border-top: 1px solid var(--line);
+  }
+
+  @media (min-width: 768px) {
+    .scene-compare-pane + .scene-compare-pane {
+      border-top: 0;
+      border-left: 1px solid var(--line);
+    }
+  }
+
+  .scene-compare-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      rgba(8, 8, 8, 0.88) 0%,
+      rgba(8, 8, 8, 0.15) 42%,
+      transparent 62%
+    );
+    pointer-events: none;
+  }
+
+  .scene-compare-copy {
+    position: absolute;
+    inset-inline: 1.15rem;
+    bottom: 1.15rem;
+  }
+
+  .scene-compare-mesh {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    color: #c4f6b2;
+    opacity: 0.38;
+    pointer-events: none;
+  }
+
+  .quote-slot {
+    display: flex;
+    min-height: 14rem;
+    flex-direction: column;
+    justify-content: space-between;
+    border-top: 1px solid var(--line);
+    padding: 1.75rem 0 0;
+  }
+
+  @media (min-width: 768px) {
+    .quote-slot {
+      min-height: 16rem;
+      padding: 2rem 1.75rem 0;
+    }
+
+    .quote-slot:first-child {
+      padding-left: 0;
+    }
+
+    .quote-slot:last-child {
+      padding-right: 0;
+    }
+
+    .quote-slot + .quote-slot {
+      border-left: 1px solid var(--line);
+    }
+  }
+
+  /*
+   * Process radar — three rings around the same gem, so the steps have a
+   * centre to orbit rather than sitting in a row of three.
+   */
+  .process-core {
+    position: relative;
+    width: min(100%, 22rem);
+    aspect-ratio: 1;
+    margin-inline: auto;
+  }
+
+  .process-ring {
+    position: absolute;
+    inset: 0;
+    border: 1px solid color-mix(in oklab, var(--accent) 22%, var(--line));
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .process-ring-1 {
+    inset: 8%;
+    opacity: 0.9;
+  }
+
+  .process-ring-2 {
+    inset: 20%;
+    opacity: 0.55;
+    border-style: dashed;
+    animation: ring-spin 48s linear infinite;
+  }
+
+  .process-ring-3 {
+    inset: 34%;
+    opacity: 0.35;
+  }
+
+  .process-pulse {
+    position: absolute;
+    inset: 28%;
+    border-radius: 50%;
+    background: radial-gradient(
+      closest-side,
+      color-mix(in oklab, var(--accent) 28%, transparent),
+      transparent 70%
+    );
+    animation: pulse-ring 3.6s ease-out infinite;
+  }
+
+  .process-gem {
+    position: absolute;
+    inset: 28%;
+    width: auto;
+    height: auto;
+    filter: drop-shadow(0 0 16px var(--glow));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    animation: none !important;
+  }
+}

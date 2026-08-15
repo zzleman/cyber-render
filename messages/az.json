@@ -1,0 +1,743 @@
+{
+  "meta": {
+    "title": "Cyber Render — Şəbəkə renderi və render workstation icarəsi",
+    "description": "Memarlar, interyer dizaynerlər, 3D artistlər və studiyalar üçün yüksək performanslı render, remote workstation və render farm xidməti. Bakı, Azərbaycan.",
+    "titleTemplate": "{page} | Cyber Render"
+  },
+  "nav": {
+    "services": "Xidmətlər",
+    "systems": "Sistemlər",
+    "pricing": "Tariflər",
+    "software": "Proqramlar",
+    "how": "Necə işləyir?",
+    "cases": "Case Studies",
+    "faq": "FAQ",
+    "contact": "Əlaqə",
+    "openMenu": "Menyunu aç",
+    "closeMenu": "Menyunu bağla",
+    "language": "Dil",
+    "theme": "Tema",
+    "themeLight": "İşıqlı",
+    "themeDark": "Qaranlıq",
+    "themeSystem": "Sistem",
+    "signIn": "Daxil ol",
+    "dashboard": "Panel"
+  },
+  "common": {
+    "cta": {
+      "start": "Renderə başla",
+      "pricing": "Tariflərə bax",
+      "sendProject": "Layihəni göndər",
+      "selectSystem": "Sistem seç",
+      "freeTest": "Pulsuz test render",
+      "calculate": "Render vaxtını hesabla",
+      "whatsapp": "WhatsApp-da yaz",
+      "all": "Hamısı",
+      "more": "Ətraflı",
+      "back": "Geri"
+    },
+    "perHour": "AZN / saat",
+    "onRequest": "Sifarişlə",
+    "perProject": "Layihəyə uyğun",
+    "badgeNew": "YENİ",
+    "badgePopular": "POPULYAR",
+    "machines": "kompüter",
+    "machine": "kompüter",
+    "cores": "Nüvə / Thread",
+    "ram": "RAM",
+    "cpu": "Prosessor",
+    "price": "Qiymət",
+    "plan": "Tarif",
+    "loading": "Yüklənir…"
+  },
+  "hero": {
+    "eyebrow": "Cyber Render",
+    "titleTop": "Render gözləmə.",
+    "titleAccent": "Yaratmağa davam et.",
+    "subtitle": "Cyber Render — memarlar, interyer dizaynerlər, 3D artistlər və studiyalar üçün yüksək performanslı render və iş stansiyası xidmətidir.",
+    "slogan": "Ağır layihələr üçün güc. Daha sürətli render üçün Cyber Render.",
+    "stage": {
+      "scene": "Səhnə",
+      "wire": "wireframe",
+      "beauty": "final",
+      "compare": "Wireframe keçidini final kadrla müqayisə et",
+      "frames": "kadr",
+      "elapsed": "keçən vaxt",
+      "nodes": "maşın",
+      "threads": "thread"
+    },
+    "stats": {
+      "machines": {
+        "value": "40",
+        "label": "render maşını"
+      },
+      "threads": {
+        "value": "160",
+        "label": "paralel thread"
+      },
+      "ram": {
+        "value": "128 GB",
+        "label": "RAM (Studio)"
+      },
+      "price": {
+        "value": "3 AZN",
+        "label": "saatlıq başlanğıc"
+      }
+    },
+    "ticker": [
+      "3ds Max 2025",
+      "Maya 2025",
+      "Cinema 4D 2025",
+      "Blender 4.4",
+      "Lumion 2024",
+      "Twinmotion 2025.1",
+      "D5 Render",
+      "Unreal Engine"
+    ]
+  },
+  "about": {
+    "eyebrow": "Cyber Render nədir?",
+    "title": "Sizin kompüteriniz çatmırsa, layihəniz dayanmalı deyil.",
+    "text": "Cyber Render ağır 3D layihələrin render edilməsi, yüksək performanslı iş stansiyalarından istifadə və render resurslarının icarəsi üçün yaradılmış texnoloji platformadır.",
+    "text2": "2023-cü ildən Bakıda remote workstation və şəbəkə renderi eyni maşın parkından verilir.",
+    "benefits": [
+      {
+        "title": "Daha çox güc",
+        "text": "Ağır səhnələr yüksək nüvəli sistemlərdə render olunur."
+      },
+      {
+        "title": "Daha az gözləmə",
+        "text": "Render bizim maşınlarda gedir — siz öz işinizə davam edirsiniz."
+      },
+      {
+        "title": "Daha az avadanlıq xərci",
+        "text": "Yalnız ehtiyac olan saatlara ödəyirsiniz."
+      }
+    ],
+    "goals": {
+      "title": "Nəyi həll edirik",
+      "items": [
+        "Bir maşında növbə gözləmək əvəzinə render vaxtını paralel maşınlara bölmək",
+        "Avadanlıq alışını saatlıq icarə ilə əvəz etmək — 3 AZN/saatdan",
+        "Kurslara və studiyalara bir neçə maşını eyni vaxtda vermək",
+        "Proqramlar əvvəlcədən quraşdırıldığı üçün render öncəsi hazırlığı qısaltmaq"
+      ]
+    }
+  },
+  "services": {
+    "eyebrow": "Xidmətlər",
+    "title": "Xidmətlər",
+    "subtitle": "Render, remote workstation, ferma, build və upgrade — hamısı bir yerdə.",
+    "items": {
+      "render": {
+        "title": "Render",
+        "summary": "3D layihələrin render edilməsi — still, animation, interior, exterior, batch.",
+        "cta": "Render xidmətinə bax"
+      },
+      "workstation": {
+        "title": "Workstation / Remote PC",
+        "summary": "Güclü sistemlərə uzaqdan giriş. Tariflər: Solo, Turbo, Prime, Studio, Cluster.",
+        "cta": "Sistem seç"
+      },
+      "farm": {
+        "title": "Render Farm",
+        "summary": "Çoxsaylı sistem — böyük və animasiya layihələri üçün.",
+        "cta": "Ferma üçün sorğu"
+      },
+      "build": {
+        "title": "Build",
+        "summary": "Fərdi PC quraşdırma: Workstation, Render PC, 3D/Animation PC, Gaming PC.",
+        "cta": "Build sifarişi ver"
+      },
+      "upgrade": {
+        "title": "Upgrade",
+        "summary": "Mövcud sistemin yüksəldilməsi: RAM, GPU, CPU, SSD, Cooling, PSU.",
+        "cta": "Sistemimi yoxlat"
+      },
+      "software": {
+        "title": "Software",
+        "summary": "Faktiki dəstəklənən proqramların təqdimatı — render maşınlarında quraşdırılmış siyahı.",
+        "cta": "Proqram siyahısı"
+      }
+    },
+    "other": {
+      "eyebrow": "Digər xidmətlər",
+      "title": "Renderdən başqa nə edirik",
+      "items": {
+        "upgrade": {
+          "title": "PC Upgrade",
+          "text": "Render sürətini və gündəlik iş performansını artırmaq üçün mövcud komponentləri yeniləyirik."
+        },
+        "build": {
+          "title": "PC Build",
+          "text": "İş yükünüzə uyğun etibarlı və yüksək performanslı workstation-ları sıfırdan yığırıq."
+        },
+        "setup": {
+          "title": "Software Setup",
+          "text": "Produksiya pipeline-ınıza uyğun proqram dəstini quraşdırır, konfiqurasiya və optimallaşdırma edirik."
+        },
+        "consulting": {
+          "title": "Konsultasiya",
+          "text": "Layihə planlaması, texniki qərarlar və performans optimallaşdırması üzrə ekspert dəstəyi."
+        }
+      }
+    }
+  },
+  "hardware": {
+    "eyebrow": "Hardware",
+    "title": "Bu gücün arxasında nə var?",
+    "subtitle": "Real sistemlər — CPU, RAM və maşın sayı tarif cədvəli ilə eynidir.",
+    "labels": {
+      "cpu": "Prosessor",
+      "cores": "Nüvə / Thread",
+      "ram": "Yaddaş",
+      "machines": "Maşın sayı",
+      "network": "Şəbəkə",
+      "storage": "Yaddaş diski"
+    },
+    "values": {
+      "network": "Lokal yüksək sürətli şəbəkə",
+      "storage": "NVMe SSD",
+      "ramUnspecified": "Layihəyə uyğun"
+    },
+    "lineup": "Prosessor xətti",
+    "fleet": {
+      "machines": "maksimum paralel maşın",
+      "threads": "maksimum paralel thread",
+      "ram": "maksimum yaddaş"
+    }
+  },
+  "selector": {
+    "eyebrow": "Sistemi seç",
+    "title": "Sistemi seç",
+    "subtitle": "Nə etdiyinizi və layihənin nə qədər ağır olduğunu seçin — uyğun tarif göstərilir.",
+    "step1": "Nə edirsiniz?",
+    "step2": "Layihə nə qədər ağırdır?",
+    "result": "Tövsiyə olunan tarif",
+    "reset": "İlkin seçimə qaytar",
+    "defaultHint": "İlkin seçim: 3D / interyer, orta ağırlıq.",
+    "workloads": {
+      "interior": {
+        "label": "3D / İnteryer",
+        "hint": "Still kadr, vizualizasiya"
+      },
+      "heavyScene": {
+        "label": "Ağır səhnə",
+        "hint": "Yüksək rezolusiya, sıx asset"
+      },
+      "animation": {
+        "label": "Animasiya",
+        "hint": "Kadr ardıcıllığı, walkthrough"
+      },
+      "vray": {
+        "label": "V-Ray",
+        "hint": "3ds Max / Maya üzərində"
+      },
+      "corona": {
+        "label": "Corona",
+        "hint": "CPU əsaslı render"
+      },
+      "blender": {
+        "label": "Blender",
+        "hint": "Cycles / Eevee"
+      }
+    },
+    "weights": {
+      "medium": {
+        "label": "Orta",
+        "hint": "Tək kadr, standart səhnə"
+      },
+      "heavy": {
+        "label": "Ağır",
+        "hint": "Yüksək rezolusiya, çoxlu asset"
+      },
+      "extreme": {
+        "label": "Çox ağır",
+        "hint": "Uzun ardıcıllıq, nəhəng səhnə"
+      }
+    },
+    "reasons": {
+      "medium": "Orta səhnə üçün balanslı seçim — istifadə etməyəcəyiniz güc üçün ödəmirsiniz.",
+      "heavy": "Thread sayı iki dəfə çoxdur: CPU renderində vaxt uyğun nisbətdə azalır.",
+      "extreme": "Kadrlar maşınlar arasında paralel bölünür — ən ağır ardıcıllıqlar üçün."
+    }
+  },
+  "software": {
+    "eyebrow": "Proqram təminatı",
+    "title": "Faktiki dəstəklənən proqramlar",
+    "subtitle": "Siyahı render PC-nin masaüstü inventarındandır. Yalnız real quraşdırılmış proqramlar göstərilir.",
+    "categories": {
+      "3d": "3D & Animasiya",
+      "cad": "CAD & Memarlıq",
+      "realtime": "Real-time & Vizualizasiya",
+      "post": "Dizayn & post",
+      "tools": "Alətlər"
+    },
+    "note": "Hər proqram üçün dəstəklənən versiya və renderer uyğunluğu sifariş zamanı təsdiqlənir.",
+    "count": "{count} proqram"
+  },
+  "pricing": {
+    "eyebrow": "Tariflər",
+    "title": "Tariflər",
+    "subtitle": "Qiymətlər rəsmi tarif cədvəlindəndir.",
+    "tableView": "Cədvəl",
+    "cardView": "Kartlar",
+    "columns": {
+      "plan": "Tarif",
+      "machines": "Kompüter",
+      "cpu": "Prosessor",
+      "ram": "RAM",
+      "price": "Qiymət"
+    },
+    "farmPower": "Maksimum güc",
+    "items": {
+      "solo": {
+        "tagline": "14 nüvə / 20 thread — tək interyer kadrı və kurs layihələri.",
+        "bestFor": [
+          "Still render",
+          "İnteryer",
+          "Kurs layihələri"
+        ]
+      },
+      "turbo": {
+        "tagline": "16 nüvə / 32 thread — gündəlik V-Ray və Corona işi.",
+        "bestFor": [
+          "Eksteryer",
+          "V-Ray / Corona",
+          "Çoxlu kadr"
+        ]
+      },
+      "prime": {
+        "tagline": "Threadripper 9970X, 32 GB RAM — ağır səhnə və batch render.",
+        "bestFor": [
+          "Ağır səhnə",
+          "Yüksək rezolusiya",
+          "Batch render"
+        ]
+      },
+      "studio": {
+        "tagline": "128 thread, 128 GB RAM — ən ağır tək maşın işi.",
+        "bestFor": [
+          "Animasiya",
+          "Çox ağır səhnə",
+          "Studiya işi"
+        ]
+      },
+      "cluster": {
+        "tagline": "5 maşın, 160 thread — kadrlar paralel bölünür.",
+        "bestFor": [
+          "Animasiya",
+          "Deadline",
+          "Kadr bölgüsü"
+        ]
+      },
+      "render-farm": {
+        "tagline": "40 maşın — uzun ardıcıllıqlar və produksiya təhvili.",
+        "bestFor": [
+          "Uzunmetrajlı animasiya",
+          "Produksiya",
+          "Toplu təhvil"
+        ]
+      }
+    }
+  },
+  "calculator": {
+    "eyebrow": "Kalkulyator",
+    "title": "Render vaxtını və xərcini hesablayın",
+    "subtitle": "Öz maşınınızdaki kadr vaxtını yazın — hər sistem üçün gözlənilən vaxtı və qiyməti göstərək.",
+    "yourCpu": "Sizin kompüterinizin nüvə sayı",
+    "frames": "Kadr sayı",
+    "minutesPerFrame": "Bir kadrın render vaxtı (dəqiqə)",
+    "yourTime": "Sizin kompüterinizdə",
+    "onCyber": "Cyber Render-də",
+    "estCost": "Təxmini xərc",
+    "speedup": "{times}× daha sürətli",
+    "disclaimer": "Nəticələr thread sayına əsaslanan təxmini hesablamadır. Dəqiq vaxt səhnədən, renderer-dən və parametrlərdən asılıdır — real qiymət üçün pulsuz test render təklif edirik.",
+    "hours": "saat",
+    "minutes": "dəq",
+    "days": "gün"
+  },
+  "steps": {
+    "eyebrow": "Necə işləyir?",
+    "title": "Necə işləyir?",
+    "items": {
+      "send": {
+        "title": "Layihəni göndər",
+        "text": "Dəstəklənən proqramda hazır layihəni yükləyin."
+      },
+      "select": {
+        "title": "Sistemi seç",
+        "text": "Layihəyə uyğun workstation və ya render resursunu seçin."
+      },
+      "render": {
+        "title": "Render et",
+        "text": "Cyber Render gücü ilə daha sürətli nəticə alın."
+      }
+    },
+    "cta": "İlk layihəni göndər"
+  },
+  "advantages": {
+    "eyebrow": "Niyə Cyber Render?",
+    "title": "Niyə Cyber Render?",
+    "items": {
+      "faster": {
+        "title": "Daha sürətli",
+        "text": "Ağır layihələr yüksək performanslı sistemlərə ötürülür."
+      },
+      "resources": {
+        "title": "Daha çox resurs",
+        "text": "RAM, CPU və GPU məhdudiyyəti yoxdur."
+      },
+      "cheaper": {
+        "title": "Daha az xərc",
+        "text": "Yalnız ehtiyac olduqda ödəniş."
+      },
+      "workflow": {
+        "title": "Daha rahat iş prosesi",
+        "text": "Render gedərkən öz kompüterinizdə işə davam edirsiniz."
+      },
+      "deadline": {
+        "title": "Deadline-a daha yaxın",
+        "text": "Daha sürətli təhvil."
+      }
+    }
+  },
+  "beforeAfter": {
+    "eyebrow": "Before / After",
+    "title": "Eyni səhnə, iki fərqli gözləmə",
+    "subtitle": "Bu müqayisə ölçülmüş benchmark nəticəsi ilə doldurulacaq — uydurma rəqəm yazmırıq.",
+    "yourPc": "Sizin kompüteriniz",
+    "cyberRender": "Cyber Render",
+    "howTo": "Öz kompüterinizdə bir kadrın render vaxtını, kadr sayını və nüvələri yazın. Sonra düyməyə basın — sağda Cyber Render təxmini görünəcək.",
+    "resultHint": "Soldakı düyməyə basın — təxmini vaxt burada çıxacaq.",
+    "pending": "Ölçülmüş nəticə gözlənilir",
+    "pendingNote": "Cyber Render komandası ölçülmüş benchmark verdikdə bu bölmə real rəqəmlərlə doldurulacaq.",
+    "cta": "Render vaxtını hesabla"
+  },
+  "gallery": {
+    "eyebrow": "Maşın parkı",
+    "title": "Renderin getdiyi yer",
+    "subtitle": "Şəbəkə render maşınları, kabel infrastrukturu və soyutma.",
+    "placeholderNote": "Bu fotolar müvəqqəti nümunələrdir (Unsplash). Cyber Render-in öz maşın parkının fotoları və layihə renderləri təqdim edildikdə əvəz olunacaq."
+  },
+  "testimonials": {
+    "eyebrow": "Müştəri rəyləri",
+    "title": "Onlar renderi bizə həvalə edirlər",
+    "pending": "Real müştəri rəyləri gözlənilir",
+    "pendingNote": "Foto, ad-soyad, peşə və layihə növü ilə birlikdə təsdiqlənmiş rəylər təqdim edildikdə bu bölmə aktivləşəcək.",
+    "mockNote": "Nümunə rəylər — təsdiqlənmiş müştəri məlumatı gələndə əvəz olunacaq.",
+    "project": "Layihə",
+    "items": {
+      "leyla": {
+        "role": "İnteryer dizayner, Bakı",
+        "project": "Yaşayış interyeri",
+        "quote": "Ağır Corona səhnəsini öz kompüterimdə gecəyə saxlayırdım. Studio-ya göndərdikdən sonra səhərə qədər modelləşdirməyə davam etdim — kadrlar səhər hazır idi."
+      },
+      "rauf": {
+        "role": "Memar",
+        "project": "Villa eksteryeri",
+        "quote": "Deadline sıx olanda Cluster kadrları bölür. Təhvil günü növbə gözləmədik — müştəriyə vaxtında göstərdik."
+      },
+      "nigar": {
+        "role": "3D artist",
+        "project": "Animasiya / walkthrough",
+        "quote": "Walkthrough-u evdə render etmək iki gün çəkirdi. Cyber Render-də eyni səhnə bir neçə saata düşdü, mən isə növbəti shot-u yığırdım."
+      }
+    }
+  },
+  "cases": {
+    "eyebrow": "Case Studies",
+    "title": "Layihə, problem, sistem, nəticə",
+    "subtitle": "Hər case eyni strukturda: layihə → problem → istifadə olunan sistem → nəticə (vaxt/qənaət) → Before/After.",
+    "empty": "Real layihə datası tələb olunur — uydurma rəqəm və ya nümunə case yazılmır.",
+    "labels": {
+      "project": "Layihə",
+      "problem": "Problem",
+      "system": "İstifadə olunan sistem",
+      "result": "Nəticə",
+      "resultHint": "Vaxt / qənaət",
+      "beforeAfter": "Before / After",
+      "client": "Müştəri",
+      "software": "Proqram",
+      "duration": "Render vaxtı",
+      "saving": "Qənaət"
+    },
+    "readMore": "Case-i oxu",
+    "allCases": "Bütün case-lər"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Tez-tez verilən suallar",
+    "subtitle": "Cavabını tapmadınızsa, birbaşa yazın — 24 saat ərzində cavablayırıq.",
+    "searchPlaceholder": "Sualda axtar…",
+    "noResults": "Uyğun sual tapılmadı.",
+    "categories": {
+      "general": "Ümumi",
+      "render": "Render",
+      "systems": "Sistemlər",
+      "files": "Fayllar",
+      "price": "Qiymət",
+      "support": "Texniki dəstək"
+    },
+    "items": {
+      "general": [
+        {
+          "q": "Cyber Render nədir?",
+          "a": "Cyber Render ağır 3D layihələrin render edilməsi, yüksək performanslı iş stansiyalarından istifadə və render resurslarının icarəsi üçün yaradılmış texnoloji platformadır. 2023-cü ildən Azərbaycanda remote render və şəbəkə render sistemlərini bir platformada birləşdiririk."
+        },
+        {
+          "q": "Xidmət necə işləyir?",
+          "a": "Üç addım: layihəni göndərirsiniz, səhnənin ağırlığına uyğun sistemi seçirik, render bizim sistemlərdə işləyir. Siz bu müddətdə öz kompüterinizdə işə davam edirsiniz."
+        },
+        {
+          "q": "Kimlər üçündür?",
+          "a": "Memarlar, interyer dizaynerlər, 3D artistlər, animasiya studiyaları, tədris müəssisələri və kurslar üçün."
+        },
+        {
+          "q": "Güclü kompüter almağa ehtiyac varmı?",
+          "a": "Xeyr. Məqsədimiz məhz budur — avadanlığa böyük investisiya etmədən lazım olan anda lazım olan gücü icarəyə götürürsünüz."
+        }
+      ],
+      "render": [
+        {
+          "q": "Hansı proqramlar dəstəklənir?",
+          "a": "Sistemlərimizdə real quraşdırılmış proqramlar: 3ds Max 2025, Maya 2025, Cinema 4D 2025, Blender 4.4, ZBrush 2025.1, AutoCAD, Revit, Archicad, SketchUp, SOLIDWORKS, Lumion, Twinmotion, D5 Render, Unreal Engine, Adobe 2025 paketi, CorelDRAW, DaVinci Resolve və digər dəstəklənən alətlər. Tam siyahı «Proqramlar» bölməsindədir."
+        },
+        {
+          "q": "3ds Max + Corona / V-Ray dəstəklənirmi?",
+          "a": "Bəli. 3ds Max 2025 üzərində Corona 12 və V-Ray 7 quraşdırılıb. Digər plagin və versiya kombinasiyaları üçün əvvəlcədən bizimlə dəqiqləşdirin."
+        },
+        {
+          "q": "Blender layihələri qəbul olunurmu?",
+          "a": "Bəli, Blender 4.4 quraşdırılıb. Cycles və Eevee səhnələri render edilir."
+        },
+        {
+          "q": "Animasiya render edilirmi?",
+          "a": "Bəli. Animasiya üçün Cluster və Render Farm tariflərini tövsiyə edirik — kadrlar maşınlar arasında paralel bölünür."
+        },
+        {
+          "q": "Çox ağır səhnələr üçün nə təklif edirsiniz?",
+          "a": "Threadripper əsaslı Prime və Studio sistemləri, yaxud paralel render üçün Cluster. Səhnəni göndərsəniz, uyğun konfiqurasiyanı birlikdə seçirik."
+        }
+      ],
+      "systems": [
+        {
+          "q": "Hansı kompüterlər mövcuddur?",
+          "a": "Intel 14600K (14/20), Ryzen 9950X (16/32), Threadripper 9970X (32/64), Threadripper 9980X (64/128), 5× Ryzen 9950X klaster və 40 maşınlıq render ferması."
+        },
+        {
+          "q": "CPU, yoxsa GPU render seçməliyəm?",
+          "a": "Bu, istifadə etdiyiniz renderer-dən asılıdır. Corona yalnız CPU-dur; V-Ray, Cycles və real-time mühərriklər GPU-dan faydalanır. Layihənizi bildirsəniz, uyğun sistemi tövsiyə edirik."
+        },
+        {
+          "q": "Nə qədər RAM mövcuddur?",
+          "a": "Prime sistemində 32 GB, Studio sistemində 128 GB RAM var. Daha yüksək tələb olarsa əvvəlcədən bizimlə əlaqə saxlayın."
+        },
+        {
+          "q": "Layihəmə uyğun sistemi necə seçim?",
+          "a": "«Sistemi seç» bölməsindəki qısa seçicidən istifadə edin — nə üzərində işlədiyinizi və səhnənin ağırlığını seçirsiniz, sizə uyğun tarif göstərilir."
+        }
+      ],
+      "files": [
+        {
+          "q": "Faylları necə göndərə bilərəm?",
+          "a": "WhatsApp, Google Drive və ya digər bulud linki ilə göndərə bilərsiniz. Böyük layihələr üçün ayrıca yükləmə linki təqdim edirik."
+        },
+        {
+          "q": "Texture və asset-ləri də göndərməliyəmmi?",
+          "a": "Bəli. Səhnənin düzgün render olunması üçün bütün texture, proxy və xarici asset-ləri arxivləyib göndərin (3ds Max üçün Archive / Resource Collector tövsiyə olunur)."
+        },
+        {
+          "q": "Fayl ölçüsündə limit varmı?",
+          "a": "Standart limit yoxdur; çox böyük layihələr üçün göndərmə üsulunu əvvəlcədən razılaşdırırıq."
+        },
+        {
+          "q": "Layihəm təhlükəsizdirmi?",
+          "a": "Bəli. Layihələriniz yalnız render prosesi üçün istifadə olunur, üçüncü tərəflərlə paylaşılmır. Tələb olunarsa NDA imzalayırıq."
+        },
+        {
+          "q": "Fayllar nə qədər saxlanılır?",
+          "a": "Təhvildən sonra layihə faylları razılaşdırılmış müddət ərzində saxlanılır, sonra sistemlərdən silinir. Dəqiq müddət üçün bizimlə əlaqə saxlayın."
+        }
+      ],
+      "price": [
+        {
+          "q": "Qiymət necə hesablanır?",
+          "a": "Saatlıq tariflə. Yalnız sistemin real işlədiyi render vaxtına görə ödəyirsiniz — Solo 3 AZN/saat-dan başlayır."
+        },
+        {
+          "q": "Saatlıq tarifə nə daxildir?",
+          "a": "Seçdiyiniz sistemin tam gücü, quraşdırılmış proqram dəsti və texniki dəstək."
+        },
+        {
+          "q": "Minimum müddət varmı?",
+          "a": "Kiçik layihələr üçün minimum müddət tətbiq oluna bilər — sifariş zamanı dəqiqləşdirilir."
+        },
+        {
+          "q": "Böyük layihələr üçün xüsusi qiymət varmı?",
+          "a": "Bəli. Render Farm və davamlı əməkdaşlıq üçün fərdi qiymət təklifi hazırlayırıq."
+        }
+      ],
+      "support": [
+        {
+          "q": "Render zamanı problem yaranarsa nə olur?",
+          "a": "Prosesi dayandırır, səbəbi müəyyən edir və sizinlə əlaqə saxlayırıq. Bizim tərəfimizdən yaranan texniki problemlərə görə render vaxtı hesablanmır."
+        },
+        {
+          "q": "Plagin və ya versiya uyğunsuzluğu olarsa?",
+          "a": "Səhnəni açarkən uyğunsuzluq aşkarlansa, sizə bildiririk və mümkün həll variantlarını təklif edirik."
+        },
+        {
+          "q": "Render öncəsi yoxlama mümkündürmü?",
+          "a": "Bəli. Tam renderdən əvvəl test kadr və ya pulsuz test render edib nəticəni sizinlə təsdiqləyirik."
+        }
+      ]
+    }
+  },
+  "freeTest": {
+    "eyebrow": "Pulsuz test render",
+    "title": "Əvvəlcə sınayın. Sonra qərar verin.",
+    "text": "Layihədən bir səhnəni pulsuz test edib öz kompüterinizlə müqayisə edin.",
+    "points": [
+      "Bir kadr, tam keyfiyyət",
+      "Ölçülmüş vaxt müqayisəsi",
+      "Ödəniş yoxdur"
+    ],
+    "cta": "Pulsuz test render",
+    "howTo": "Öz kompüterinizdə bir kadrın render vaxtını, kadr sayını və nüvələri yazın. Sonra «Render vaxtını hesabla» — sağda təxmini vaxt çıxacaq.",
+    "resultHint": "Soldakı düyməyə basın — təxmini vaxt burada görünəcək."
+  },
+  "contact": {
+    "eyebrow": "Əlaqə",
+    "title": "Növbəti layihəniz hazırdır?",
+    "subtitle": "Render gözləmək əvəzinə yaratmağa davam edin.",
+    "phone": "Telefon / WhatsApp",
+    "email": "E-poçt",
+    "address": "Ünvan",
+    "addressValue": "6 Üzeyir Hacıbəyov, Bakı, Azərbaycan",
+    "social": "Sosial şəbəkə",
+    "hours": "Cavab müddəti",
+    "hoursValue": "Sorğulara 24 saat ərzində cavab veririk",
+    "form": {
+      "title": "Layihə sorğusu",
+      "name": "Ad, soyad",
+      "namePlaceholder": "Adınız",
+      "contact": "Telefon və ya e-poçt",
+      "contactPlaceholder": "+994 __ ___ __ __",
+      "software": "İstifadə etdiyiniz proqram",
+      "softwarePlaceholder": "Məsələn: 3ds Max + Corona",
+      "plan": "Maraqlandığınız tarif",
+      "planAny": "Hələ qərar verməmişəm",
+      "message": "Layihə haqqında",
+      "messagePlaceholder": "Səhnə ölçüsü, kadr sayı, deadline…",
+      "submit": "Layihəni göndər",
+      "submitting": "Göndərilir…",
+      "successTitle": "Sorğunuz hazırdır",
+      "successText": "WhatsApp pəncərəsində mesajınızı açırıq — göndər düyməsinə basmağınız kifayətdir.",
+      "openWhatsapp": "WhatsApp-da davam et",
+      "reset": "Yeni sorğu",
+      "errors": {
+        "name": "Adınızı daxil edin",
+        "contact": "Telefon və ya e-poçt daxil edin",
+        "message": "Layihə haqqında qısa məlumat yazın"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Ağır layihələr üçün güc. Daha sürətli render üçün Cyber Render.",
+    "navTitle": "Naviqasiya",
+    "servicesTitle": "Xidmətlər",
+    "contactTitle": "Əlaqə",
+    "rights": "Bütün hüquqlar qorunur.",
+    "madeIn": "Bakı, Azərbaycan"
+  },
+  "auth": {
+    "demoNotice": "Demo rejim — hazırda real autentifikasiya backend-i qoşulmayıb.",
+    "signIn": {
+      "title": "Hesabınıza daxil olun",
+      "subtitle": "Render tapşırıqlarınızı və balansınızı izləyin.",
+      "email": "E-poçt",
+      "password": "Şifrə",
+      "submit": "Daxil ol",
+      "noAccount": "Hesabınız yoxdur?",
+      "register": "Qeydiyyatdan keçin",
+      "forgot": "Şifrəni unutmusunuz?",
+      "demoHint": "İstənilən e-poçt və şifrə ilə demo panelə keçə bilərsiniz."
+    },
+    "signUp": {
+      "title": "Hesab yaradın",
+      "subtitle": "İlk layihənizi göndərmək üçün bir neçə saniyə kifayətdir.",
+      "name": "Ad, soyad",
+      "submit": "Qeydiyyatdan keç",
+      "hasAccount": "Artıq hesabınız var?",
+      "signIn": "Daxil olun"
+    },
+    "signOut": "Çıxış"
+  },
+  "dashboard": {
+    "title": "Render paneli",
+    "welcome": "Xoş gəldiniz, {name}",
+    "demoNotice": "Bu panel demo məlumatlarla işləyir.",
+    "stats": {
+      "activeJobs": "Aktiv tapşırıq",
+      "completed": "Tamamlanmış render",
+      "hoursUsed": "İstifadə olunan saat",
+      "balance": "Balans"
+    },
+    "jobs": {
+      "title": "Render tapşırıqları",
+      "columns": {
+        "project": "Layihə",
+        "plan": "Sistem",
+        "frames": "Kadr",
+        "progress": "Gedişat",
+        "status": "Status",
+        "cost": "Xərc"
+      },
+      "status": {
+        "running": "İşləyir",
+        "queued": "Növbədə",
+        "done": "Hazır",
+        "failed": "Xəta"
+      }
+    },
+    "newJob": "Yeni render göndər",
+    "nav": {
+      "overview": "İcmal",
+      "jobs": "Tapşırıqlar",
+      "billing": "Ödənişlər",
+      "settings": "Tənzimləmələr"
+    }
+  },
+  "notFound": {
+    "title": "Səhifə tapılmadı",
+    "text": "Axtardığınız səhifə köçürülüb və ya heç vaxt mövcud olmayıb.",
+    "cta": "Ana səhifəyə qayıt"
+  },
+  "pages": {
+    "pricing": {
+      "title": "Tariflər",
+      "lead": "Altı sistem, bir qayda: yalnız renderin işlədiyi saatlara ödəyirsiniz."
+    },
+    "services": {
+      "title": "Xidmətlər",
+      "lead": "Renderdən sistem quraşdırmağa qədər — bütün texniki yük bizim tərəfdə."
+    },
+    "software": {
+      "title": "Proqram təminatı",
+      "lead": "Render maşınlarımızda faktiki quraşdırılmış proqramların tam siyahısı."
+    },
+    "cases": {
+      "title": "Case Studies",
+      "lead": "Layihə → problem → sistem → nəticə (vaxt/qənaət) → Before/After. Yalnız real data."
+    },
+    "faq": {
+      "title": "FAQ",
+      "lead": "Render, sistemlər, fayllar və qiymətlər haqqında ən çox verilən suallar."
+    },
+    "contact": {
+      "title": "Əlaqə",
+      "lead": "Render gözləmək əvəzinə yaratmağa davam edin."
+    }
+  }
+}
