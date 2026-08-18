@@ -94,9 +94,9 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       suppressHydrationWarning
-      className={`${plexSans.variable} ${plexSerif.variable} ${plexMono.variable} dark h-full`}
+      className={`${plexSans.variable} ${plexSerif.variable} ${plexMono.variable} dark`}
     >
-      <body className="flex min-h-full flex-col">
+      <body className="flex min-h-svh flex-col">
         <NextIntlClientProvider locale={locale} messages={messages}>
           <Providers>
             <SmoothScroll>

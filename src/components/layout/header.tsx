@@ -30,6 +30,7 @@ export function Header() {
     else lenis?.start();
     return () => {
       document.body.style.overflow = "";
+      lenis?.start();
     };
   }, [open, lenis]);
 
@@ -41,7 +42,7 @@ export function Header() {
       className={cn(
         "fixed inset-x-0 top-0 z-50 border-b transition-[background-color,border-color,backdrop-filter] duration-300",
         scrolled || open
-          ? "border-line bg-canvas/85 backdrop-blur-xl"
+          ? "border-line bg-canvas/95"
           : "border-transparent bg-transparent",
       )}
     >
@@ -128,6 +129,7 @@ export function Header() {
     </header>
 
       <div
+        data-lenis-prevent
         className={cn(
           "fixed inset-x-0 bottom-0 top-18 z-40 overflow-y-auto border-t border-line bg-canvas px-5 pb-10 pt-2 transition-all duration-200 lg:hidden",
           open

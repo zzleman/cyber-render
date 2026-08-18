@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { ArrowRight } from "lucide-react";
 import { ButtonLink } from "@/components/ui/button";
 import { RevealIntro, RevealChild } from "@/components/ui/reveal";
+import { HeroVideo } from "./hero-video";
 import { anchors } from "@/lib/nav";
 
 const statKeys = ["machines", "threads", "ram", "price"] as const;
@@ -22,18 +23,7 @@ export function Hero() {
         sizes="100vw"
         className="hero-film-poster"
       />
-      <video
-        className="hero-film-video"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="auto"
-        poster="/hero/hero-poster.jpg"
-        aria-hidden
-      >
-        <source src="/hero/hero-video.mp4" type="video/mp4" />
-      </video>
+      <HeroVideo />
       <div className="hero-film-shade" aria-hidden />
 
       <div className="relative z-10 flex min-h-svh flex-col">
@@ -99,10 +89,7 @@ export function Hero() {
 
         <div className="relative z-10 border-t border-white/10 bg-black/35">
           <div className="container-page">
-            <div
-              data-lenis-prevent
-              className="flex items-center justify-center gap-x-4 gap-y-1.5 overflow-x-auto py-3 max-md:[scrollbar-width:none] md:flex-wrap max-md:[&::-webkit-scrollbar]:hidden"
-            >
+            <div className="flex items-center justify-center gap-x-4 gap-y-1.5 overflow-x-auto py-3 max-md:[scrollbar-width:none] md:flex-wrap max-md:[&::-webkit-scrollbar]:hidden">
               {ticker.map((item, index) => (
                 <span key={item} className="shrink-0 text-xs text-white/55">
                   {index > 0 ? (

@@ -7,7 +7,7 @@ import { ArrowLeft, ArrowRight, Play } from "lucide-react";
 import { services, type Service } from "@/data/services";
 import { Link } from "@/i18n/navigation";
 import { ButtonLink } from "@/components/ui/button";
-import { revealEase } from "@/components/ui/reveal";
+import { rise, stagger } from "@/components/ui/reveal";
 import { anchors } from "@/lib/nav";
 import { cn } from "@/lib/utils";
 import { motion } from "motion/react";
@@ -57,21 +57,28 @@ export function Services({ withHeading = true }: { withHeading?: boolean }) {
           ) : null}
 
           <div className={cn("relative", withHeading ? "mt-14" : "mt-2")}>
-            <div
+            {/*
+             * The stagger lives on the rail, not the cards: cards sitting off
+             * the right edge would otherwise never enter view and stay blank
+             * until swiped to.
+             */}
+            <motion.div
               ref={scroller}
               className="flex snap-x snap-mandatory items-stretch gap-5 overflow-x-auto px-1 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-              data-lenis-prevent
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: "some", margin: "80px 0px" }}
+              variants={stagger}
             >
               {services.map((service, index) => (
                 <ServiceSlide
                   key={service.id}
                   service={service}
-                  index={index}
                   active={active === index}
                   onActivate={() => setActive(index)}
                 />
               ))}
-            </div>
+            </motion.div>
 
             <div className="mt-4 flex justify-center gap-2">
               <button
@@ -99,12 +106,10 @@ export function Services({ withHeading = true }: { withHeading?: boolean }) {
 
 function ServiceSlide({
   service,
-  index,
   active,
   onActivate,
 }: {
   service: Service;
-  index: number;
   active: boolean;
   onActivate: () => void;
 }) {
@@ -115,10 +120,7 @@ function ServiceSlide({
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 28 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
-      transition={{ duration: 0.65, ease: revealEase, delay: index * 0.08 }}
+      variants={rise}
       className="w-[min(100%,20.5rem)] shrink-0 snap-center"
     >
     <Link

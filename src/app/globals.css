@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "lenis/dist/lenis.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -323,9 +324,6 @@
     /* Sit under the fixed header — main has pt-18, so pull the film back up. */
     margin-top: -4.5rem;
     background-color: #0a0a0a;
-    background-image: url("/hero/hero-poster.jpg");
-    background-size: cover;
-    background-position: center;
     --heading: #f4f5f2;
     --body: #eceee9;
     --muted: rgba(244, 245, 242, 0.62);
@@ -357,12 +355,6 @@
   @media (prefers-reduced-motion: reduce) {
     .hero-film-video {
       display: none;
-    }
-
-    .hero-film {
-      background-image: url("/hero/hero-poster.jpg");
-      background-size: cover;
-      background-position: center;
     }
   }
   .display-1 {
