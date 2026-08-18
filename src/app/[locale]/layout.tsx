@@ -9,6 +9,7 @@ import { Providers } from "@/components/providers";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { ColumnRules } from "@/components/ui/column-rules";
+import { SmoothScroll } from "@/components/smooth-scroll";
 import "../globals.css";
 
 const plexSans = IBM_Plex_Sans({
@@ -98,6 +99,7 @@ export default async function LocaleLayout({
       <body className="flex min-h-full flex-col">
         <NextIntlClientProvider locale={locale} messages={messages}>
           <Providers>
+            <SmoothScroll>
             <Header />
             <div className="relative flex flex-1 flex-col">
               <ColumnRules />
@@ -106,6 +108,7 @@ export default async function LocaleLayout({
                 <Footer />
               </div>
             </div>
+            </SmoothScroll>
           </Providers>
         </NextIntlClientProvider>
       </body>

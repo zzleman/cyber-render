@@ -39,21 +39,6 @@ export default async function CaseStudyPage({
   const t = await getTranslations({ locale, namespace: "cases" });
   const tc = await getTranslations({ locale, namespace: "common" });
 
-  const result = [item.renderTime, item.saving].filter(Boolean).join(" · ");
-  const beforeAfter =
-    item.before && item.after
-      ? `${item.before} → ${item.after}`
-      : item.before || item.after || "";
-
-  const facts = [
-    { label: t("labels.project"), value: item.title },
-    item.problem ? { label: t("labels.problem"), value: item.problem } : null,
-    item.plan ? { label: t("labels.system"), value: item.plan } : null,
-    result ? { label: t("labels.result"), value: result } : null,
-    beforeAfter ? { label: t("labels.beforeAfter"), value: beforeAfter } : null,
-    item.client ? { label: t("labels.client"), value: item.client } : null,
-  ].filter(Boolean) as { label: string; value: string }[];
-
   return (
     <>
       <PageHero eyebrow={t("eyebrow")} title={item.title} lead={item.summary}>
@@ -67,21 +52,8 @@ export default async function CaseStudyPage({
       </PageHero>
 
       <section className="section border-b border-line">
-        <div className="container-page grid gap-x-12 gap-y-10 lg:grid-cols-[0.28fr_0.72fr]">
-          {facts.length ? (
-            <dl className="h-fit border-t border-line-strong lg:sticky lg:top-28">
-              {facts.map((fact) => (
-                <div key={fact.label} className="border-b border-line py-4">
-                  <dt className="label text-[0.625rem]">{fact.label}</dt>
-                  <dd className="mt-1.5 text-sm text-heading">{fact.value}</dd>
-                </div>
-              ))}
-            </dl>
-          ) : (
-            <div />
-          )}
-
-          <article className="prose-case max-w-none">
+        <div className="container-page">
+          <article className="prose-case max-w-3xl">
             <MDXRemote source={item.content} />
           </article>
         </div>

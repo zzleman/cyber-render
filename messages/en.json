@@ -97,7 +97,7 @@
   },
   "about": {
     "eyebrow": "What is Cyber Render?",
-    "title": "If your computer isn't enough, your project doesn't have to stop.",
+    "title": "If your computer isn't enough, <accent>your project doesn't have to stop.</accent>",
     "text": "Cyber Render is a technology platform for rendering heavy 3D projects, using high-performance workstations, and renting render resources.",
     "text2": "Remote workstations and network rendering have been running from the same fleet in Baku since 2023.",
     "benefits": [
@@ -128,6 +128,9 @@
     "eyebrow": "Services",
     "title": "Services",
     "subtitle": "Render, remote workstation, farm, build and upgrade — in one place.",
+    "viewAll": "View all services",
+    "prev": "Previous service",
+    "next": "Next service",
     "items": {
       "render": {
         "title": "Render",
@@ -186,7 +189,7 @@
   "hardware": {
     "eyebrow": "Hardware",
     "title": "What's behind this power?",
-    "subtitle": "Real systems — CPU, RAM and machine count match the rate card.",
+    "subtitle": "Peak figures for the fleet. Machine and CPU detail is on the rate cards.",
     "labels": {
       "cpu": "Processor",
       "cores": "Cores / Threads",
@@ -204,7 +207,8 @@
     "fleet": {
       "machines": "machines in parallel, peak",
       "threads": "threads in parallel, peak",
-      "ram": "memory, peak"
+      "ram": "memory, peak",
+      "cores": "cores, peak"
     }
   },
   "selector": {
@@ -266,6 +270,7 @@
     "eyebrow": "Software",
     "title": "Software actually installed",
     "subtitle": "The list comes from the render PC desktop. Only software that is really installed is shown.",
+    "all": "All",
     "categories": {
       "3d": "3D & Animation",
       "cad": "CAD & Architecture",
@@ -447,8 +452,8 @@
   },
   "cases": {
     "eyebrow": "Case Studies",
-    "title": "Project, problem, system, result",
-    "subtitle": "Every case follows the same structure: project → problem → system used → result (time/savings) → Before/After.",
+    "title": "Case Studies",
+    "subtitle": "Published projects will appear here once real case data is ready.",
     "empty": "Real project data is required — we don't publish invented numbers or sample cases.",
     "labels": {
       "project": "Project",
@@ -729,7 +734,7 @@
     },
     "cases": {
       "title": "Case Studies",
-      "lead": "Project → problem → system → result (time/savings) → Before/After. Real data only."
+      "lead": "Real project data only — no invented numbers or sample cases."
     },
     "faq": {
       "title": "FAQ",

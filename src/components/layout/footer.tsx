@@ -10,6 +10,7 @@ import { mainNav } from "@/lib/nav";
 import { services } from "@/data/services";
 import { site } from "@/data/site";
 import { Logo } from "./logo";
+import { Reveal } from "@/components/ui/reveal";
 
 export function Footer() {
   const t = useTranslations("footer");
@@ -20,7 +21,9 @@ export function Footer() {
     <footer className="relative overflow-hidden border-t border-line surface-raised">
       <div className="container-page relative py-14 md:py-16">
         {/* A closing statement before the directory. */}
-        <p className="section-title max-w-3xl">{t("tagline")}</p>
+        <Reveal>
+          <p className="section-title max-w-3xl">{t("tagline")}</p>
+        </Reveal>
 
         <div className="mt-14 grid gap-10 border-t border-line pt-10 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.2fr]">
           <div className="flex flex-col items-start gap-5">

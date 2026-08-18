@@ -13,6 +13,7 @@ import {
   type WorkloadId,
 } from "@/data/selector";
 import { ButtonLink, Button } from "@/components/ui/button";
+import { Reveal } from "@/components/ui/reveal";
 import { anchors } from "@/lib/nav";
 import { cn } from "@/lib/utils";
 
@@ -32,10 +33,12 @@ export function SystemSelector() {
       className="border-b border-line surface-raised pt-14 pb-10 md:pt-20 md:pb-12"
     >
       <div className="container-page">
-        <h2 className="section-title max-w-xl">{t("title")}</h2>
-        <p className="mt-3 max-w-xl text-[0.9375rem] leading-relaxed text-muted">
-          {t("subtitle")}
-        </p>
+        <Reveal>
+          <h2 className="section-title max-w-xl">{t("title")}</h2>
+          <p className="mt-3 max-w-xl text-[0.9375rem] leading-relaxed text-muted">
+            {t("subtitle")}
+          </p>
+        </Reveal>
 
         <div className="mt-10 grid gap-x-10 gap-y-12 lg:grid-cols-12">
           <div className="flex flex-col gap-9 lg:col-span-7">

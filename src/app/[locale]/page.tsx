@@ -11,7 +11,6 @@ import { Steps } from "@/components/sections/steps";
 import { Advantages } from "@/components/sections/advantages";
 import { BeforeAfter } from "@/components/sections/before-after";
 import { Testimonials } from "@/components/sections/testimonials";
-import { Cases } from "@/components/sections/cases";
 import { Faq } from "@/components/sections/faq";
 import { FreeTest } from "@/components/sections/free-test";
 import { Contact } from "@/components/sections/contact";
@@ -35,11 +34,10 @@ export default async function HomePage({
       <SystemSelector />
       <Software />
       <Pricing />
-      <Steps />
       <Advantages />
+      <Steps />
       <BeforeAfter />
       <Testimonials />
-      <Cases locale={locale as Locale} limit={4} />
       <Faq />
       <FreeTest />
       <Contact />

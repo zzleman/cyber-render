@@ -97,7 +97,7 @@
   },
   "about": {
     "eyebrow": "Cyber Render nədir?",
-    "title": "Sizin kompüteriniz çatmırsa, layihəniz dayanmalı deyil.",
+    "title": "Sizin kompüteriniz çatmırsa, <accent>layihəniz dayanmalı deyil.</accent>",
     "text": "Cyber Render ağır 3D layihələrin render edilməsi, yüksək performanslı iş stansiyalarından istifadə və render resurslarının icarəsi üçün yaradılmış texnoloji platformadır.",
     "text2": "2023-cü ildən Bakıda remote workstation və şəbəkə renderi eyni maşın parkından verilir.",
     "benefits": [
@@ -128,6 +128,9 @@
     "eyebrow": "Xidmətlər",
     "title": "Xidmətlər",
     "subtitle": "Render, remote workstation, ferma, build və upgrade — hamısı bir yerdə.",
+    "viewAll": "Bütün xidmətlər",
+    "prev": "Əvvəlki xidmət",
+    "next": "Növbəti xidmət",
     "items": {
       "render": {
         "title": "Render",
@@ -186,7 +189,7 @@
   "hardware": {
     "eyebrow": "Hardware",
     "title": "Bu gücün arxasında nə var?",
-    "subtitle": "Real sistemlər — CPU, RAM və maşın sayı tarif cədvəli ilə eynidir.",
+    "subtitle": "Parkın zirvə göstəriciləri. Maşın və prosessor təfərrüatı tariflərdədir.",
     "labels": {
       "cpu": "Prosessor",
       "cores": "Nüvə / Thread",
@@ -204,7 +207,8 @@
     "fleet": {
       "machines": "maksimum paralel maşın",
       "threads": "maksimum paralel thread",
-      "ram": "maksimum yaddaş"
+      "ram": "maksimum yaddaş",
+      "cores": "maksimum nüvə"
     }
   },
   "selector": {
@@ -266,6 +270,7 @@
     "eyebrow": "Proqram təminatı",
     "title": "Faktiki dəstəklənən proqramlar",
     "subtitle": "Siyahı render PC-nin masaüstü inventarındandır. Yalnız real quraşdırılmış proqramlar göstərilir.",
+    "all": "Hamısı",
     "categories": {
       "3d": "3D & Animasiya",
       "cad": "CAD & Memarlıq",
@@ -447,8 +452,8 @@
   },
   "cases": {
     "eyebrow": "Case Studies",
-    "title": "Layihə, problem, sistem, nəticə",
-    "subtitle": "Hər case eyni strukturda: layihə → problem → istifadə olunan sistem → nəticə (vaxt/qənaət) → Before/After.",
+    "title": "Case Studies",
+    "subtitle": "Real layihələr təqdim olunanda burada görünəcək.",
     "empty": "Real layihə datası tələb olunur — uydurma rəqəm və ya nümunə case yazılmır.",
     "labels": {
       "project": "Layihə",
@@ -729,7 +734,7 @@
     },
     "cases": {
       "title": "Case Studies",
-      "lead": "Layihə → problem → sistem → nəticə (vaxt/qənaət) → Before/After. Yalnız real data."
+      "lead": "Yalnız real layihə datası — uydurma rəqəm və ya nümunə case yazılmır."
     },
     "faq": {
       "title": "FAQ",

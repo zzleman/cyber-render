@@ -7,6 +7,7 @@ import {
   WhatsappIcon,
 } from "@/components/ui/social-icons";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { Reveal } from "@/components/ui/reveal";
 import { ProjectForm } from "@/components/forms/project-form";
 import { site } from "@/data/site";
 import { anchors } from "@/lib/nav";
@@ -22,7 +23,7 @@ export function Contact({ withHeading = true }: { withHeading?: boolean }) {
       }
     >
       <div className="container-page grid gap-x-12 gap-y-14 lg:grid-cols-12">
-        <div className="lg:col-span-5">
+        <Reveal className="lg:col-span-5" variant="left">
           {withHeading ? (
             <SectionHeading title={t("title")} subtitle={t("subtitle")} />
           ) : null}
@@ -72,11 +73,11 @@ export function Contact({ withHeading = true }: { withHeading?: boolean }) {
               <WhatsappIcon className="size-4" />
             </Social>
           </div>
-        </div>
+        </Reveal>
 
-        <div className="lg:col-span-6 lg:col-start-7">
+        <Reveal className="lg:col-span-6 lg:col-start-7" variant="right">
           <ProjectForm />
-        </div>
+        </Reveal>
       </div>
     </section>
   );

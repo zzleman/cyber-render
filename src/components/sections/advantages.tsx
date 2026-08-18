@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { advantageIds } from "@/data/services";
 import { WireframeGem } from "@/components/visuals/wireframe-gem";
+import { Reveal, RevealBlock, RevealChild } from "@/components/ui/reveal";
 import { anchors } from "@/lib/nav";
 import { cn } from "@/lib/utils";
 
@@ -21,13 +22,16 @@ export function Advantages() {
       className="section overflow-hidden border-b border-line surface-raised"
     >
       <div className="container-page">
-        <h2 className="section-title max-w-xl">{t("title")}</h2>
+        <Reveal>
+          <p className="slash-kicker">{t("eyebrow")}</p>
+          <h2 className="section-title mt-4 max-w-xl">{t("title")}</h2>
+        </Reveal>
 
-        <div className="relative mt-16 grid gap-y-14 sm:gap-y-16 lg:grid-cols-12 lg:gap-x-10 lg:gap-y-24">
+        <RevealBlock className="relative mt-16 grid gap-y-14 sm:gap-y-16 lg:grid-cols-12 lg:gap-x-10 lg:gap-y-24">
           <WireframeGem className="pointer-events-none absolute top-1/2 left-1/2 hidden w-64 -translate-x-1/2 -translate-y-1/2 text-accent opacity-[0.18] lg:block" />
 
           {advantageIds.map((id) => (
-            <article key={id} className={cn("relative", place[id])}>
+            <RevealChild key={id} className={cn("relative", place[id])}>
               <h3 className="advantage-lead">{t(`items.${id}.title`)}</h3>
               <p
                 className={cn(
@@ -41,9 +45,9 @@ export function Advantages() {
               >
                 {t(`items.${id}.text`)}
               </p>
-            </article>
+            </RevealChild>
           ))}
-        </div>
+        </RevealBlock>
       </div>
     </section>
   );

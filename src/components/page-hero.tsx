@@ -19,7 +19,7 @@ export function PageHero({
         ) : null}
 
         <div className="mt-4 grid gap-x-10 gap-y-5 lg:grid-cols-12">
-          <h1 className="section-title text-[1.75rem] md:text-[2.25rem] lg:col-span-8">
+          <h1 className="section-title lg:col-span-8">
             {title}
           </h1>
           {lead ? (

@@ -189,7 +189,7 @@
   }
 
   html {
-    scroll-behavior: smooth;
+    scroll-behavior: auto;
     scroll-padding-top: 5.5rem;
     -webkit-tap-highlight-color: transparent;
   }
@@ -384,9 +384,34 @@
     font-weight: 600;
     color: var(--heading);
     text-wrap: balance;
-    font-size: clamp(1.5rem, 2.4vw, 2.125rem);
-    line-height: 1.15;
-    letter-spacing: -0.022em;
+    font-size: clamp(2.05rem, 4.4vw, 3.35rem);
+    line-height: 1.08;
+    letter-spacing: -0.038em;
+  }
+
+  .section-title-accent {
+    color: var(--accent);
+  }
+
+  .slash-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+  }
+
+  .slash-kicker::before {
+    content: "// ";
+  }
+
+  .services-band {
+    background-color: #0b0d0b;
+    background-image: repeating-linear-gradient(
+      -45deg,
+      transparent 0 16px,
+      rgba(255, 255, 255, 0.018) 16px 17px
+    );
   }
 
   /*
@@ -398,9 +423,9 @@
     font-weight: 600;
     color: var(--heading);
     text-wrap: balance;
-    font-size: clamp(1.85rem, 3.4vw, 2.75rem);
-    line-height: 1.1;
-    letter-spacing: -0.032em;
+    font-size: clamp(2.15rem, 4.8vw, 3.6rem);
+    line-height: 1.06;
+    letter-spacing: -0.04em;
   }
 
   /*

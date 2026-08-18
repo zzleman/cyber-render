@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Menu, X } from "lucide-react";
+import { useLenis } from "lenis/react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { mainNav } from "@/lib/nav";
 import { cn } from "@/lib/utils";
@@ -17,20 +18,20 @@ export function Header() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const lenis = useLenis();
 
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  useLenis(({ scroll }) => {
+    setScrolled(scroll > 8);
+  });
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
+    if (open) lenis?.stop();
+    else lenis?.start();
     return () => {
       document.body.style.overflow = "";
     };
-  }, [open]);
+  }, [open, lenis]);
 
   const overFilm = pathname === "/" && !scrolled && !open;
 
